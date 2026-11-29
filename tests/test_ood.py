@@ -156,9 +156,11 @@ def test_run_matrix_end_to_end_dispatch_only() -> None:
 def test_breakdown_condition_carries_windows() -> None:
     inst = load_native("ft06")
     cond = breakdown_condition(0.05, seed=7)
-    _, windows = cond.transform(inst)
+    _, windows, meta = cond.transform(inst)
     assert windows is not None
     assert any(ws for ws in windows.values())
+    assert meta["achieved_unavailability"] == pytest.approx(0.05, abs=0.01)
+    assert meta["num_windows"] > 0
 
 
 def test_split_instance_solves_end_to_end() -> None:
