@@ -1,14 +1,17 @@
 # syntax=docker/dockerfile:1
 # Reproducibility contract: base image pinned by digest (resolved 2026-11-29
-# from hub.docker.com for tag 3.12-slim) and dependency versions pinned in
-# pyproject.toml. Rebuilding this image reproduces leaderboard runs.
+# from hub.docker.com for tag 3.12-slim) and ALL dependencies — including
+# transitives — installed from the committed requirements.lock, so a rebuild
+# of this image reproduces leaderboard runs.
 
 FROM python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 AS builder
 
 WORKDIR /build
+COPY requirements.lock ./
+RUN pip install --no-cache-dir -r requirements.lock
 COPY pyproject.toml README.md LICENSE ./
 COPY src ./src
-RUN pip install --no-cache-dir --prefix=/install .
+RUN pip install --no-cache-dir --no-deps --prefix=/install .
 
 FROM python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 AS runtime
 

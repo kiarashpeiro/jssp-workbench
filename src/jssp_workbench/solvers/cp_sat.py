@@ -132,8 +132,9 @@ class CPSATSolver:
                         end=start + instance.duration_matrix[j][k],
                     )
                 )
-        # Independent verification before anything downstream trusts this solution.
-        assert_valid(instance, ops)
+        # Independent verification before anything downstream trusts this
+        # solution — under the same availability windows the model solved with.
+        assert_valid(instance, ops, unavailability=unavailability)
 
         return SolverResult(
             solver=f"cp-sat(w={self.num_workers},seed={self.seed})",

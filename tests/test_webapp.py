@@ -93,3 +93,31 @@ def test_gantt_rejects_infeasible_schedule() -> None:
     resp = client.post("/api/gantt", json={"instance_name": "ft06", "schedule": rows})
     assert resp.status_code == 400
     assert "infeasible" in resp.json()["detail"].lower()
+
+
+def test_race_orb07_upload_with_zero_duration_ops() -> None:
+    """P0 regression: the race API must survive a zero-duration instance."""
+    from jssp_workbench.instance_io import load_native, taillard_to_text
+
+    text = taillard_to_text(load_native("orb07"))
+    resp = client.post("/api/race", json={"upload_text": text, "with_cp_sat": False})
+    assert resp.status_code == 200
+    data = resp.json()
+    assert {r["solver"] for r in data["results"]} == {
+        "spt@giffler-thompson",
+        "mwkr@giffler-thompson",
+    }
+
+
+def test_race_rejects_empty_selection() -> None:
+    resp = client.post(
+        "/api/race",
+        json={"instance_name": "ft06", "rules": [], "with_cp_sat": False},
+    )
+    assert resp.status_code == 400
+    assert "at least one solver" in resp.json()["detail"]
+
+
+def test_race_rejects_oversized_upload() -> None:
+    resp = client.post("/api/race", json={"upload_text": "1 1\n0 1\n" * 100_000})
+    assert resp.status_code == 413

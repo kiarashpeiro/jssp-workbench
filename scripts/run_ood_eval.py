@@ -101,6 +101,10 @@ def main() -> int:
         "",
         "## One-sample Wilcoxon signed-rank on paired deltas (H0: median delta = 0)",
         "",
+        f"Paired n = {len(instances)} per row; p-values are Holm-Bonferroni corrected across "
+        f"the {len(stats) if stats is not None else 0} tests in this family. With n this small, "
+        "treat all p-values as exploratory and read effect sizes alongside them.",
+        "",
         markdown_table(stats),
         "",
         "Effect size is the matched-pairs rank-biserial correlation (positive = degradation).",

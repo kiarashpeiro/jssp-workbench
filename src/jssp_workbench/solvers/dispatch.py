@@ -58,6 +58,11 @@ def _mwkr_key(c: _Candidate) -> tuple:
 def _make_selector(
     rule: RuleName, rng: random.Random | None
 ) -> Callable[[list[_Candidate]], _Candidate]:
+    if callable(rule):
+        # Custom policy hook (RL plugin interface): a callable receives the
+        # candidate operation views for the current conflict set and returns
+        # its choice. Must be deterministic for a given policy state + seed.
+        return rule
     if rule == "spt":
         return lambda candidates: min(candidates, key=_spt_key)
     if rule == "mwkr":
@@ -68,7 +73,7 @@ def _make_selector(
         return lambda candidates: min(
             candidates, key=lambda c: (rng.random(), c.job_id, c.position)
         )
-    raise ValueError(f"unknown rule {rule!r}; expected 'spt', 'mwkr', or 'random'")
+    raise ValueError(f"unknown rule {rule!r}; expected 'spt', 'mwkr', 'random', or a callable")
 
 
 def generate_schedule(
@@ -125,8 +130,13 @@ def generate_schedule(
         if sgs == "giffler-thompson":
             ec_min = min(c.est + c.duration for c in candidates)
             best = min(candidates, key=lambda c: (c.est + c.duration, c.job_id, c.position))
+            # The argmin-EC operation always belongs to the conflict set: with a
+            # zero-duration op (orb07 quirk), EST == EC* and the strict `est <`
+            # filter alone would empty the set and crash the selection step.
             conflict = [
-                c for c in candidates if c.machine_id == best.machine_id and c.est < ec_min
+                c
+                for c in candidates
+                if c.machine_id == best.machine_id and (c.est < ec_min or c is best)
             ]
         else:  # non-delay
             est_min = min(c.est for c in candidates)

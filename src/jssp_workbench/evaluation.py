@@ -205,20 +205,39 @@ def rank_biserial(deltas: list[float]) -> float:
 
 
 def one_sample_wilcoxon(deltas: list[float]) -> dict[str, Any]:
-    """Signed-rank test of H0: median paired delta = 0, with rank-biserial effect size."""
+    """Signed-rank test of H0: median paired delta = 0, with rank-biserial effect size.
+
+    ``median_delta`` is the sample median over ALL paired deltas (zero deltas
+    are real "no change" observations and stay in the median; they are excluded
+    from ``n`` because the Wilcoxon zero_method="wilcox" drops them from the
+    test itself).
+    """
+    import statistics
+
     n = len([d for d in deltas if d != 0])
-    if n == 0:
+    if not deltas:
         return {"n": 0, "statistic": None, "p_value": None, "effect_size": None,
-                "median_delta": 0.0}
+                "median_delta": None}
     stat, p = wilcoxon(deltas, alternative="two-sided", zero_method="wilcox")
-    med = float(sorted(deltas)[len(deltas) // 2])
     return {
         "n": n,
         "statistic": float(stat),
         "p_value": float(p),
         "effect_size": rank_biserial(deltas),
-        "median_delta": med,
+        "median_delta": float(statistics.median(deltas)),
     }
+
+
+def holm_adjust(p_values: list[float]) -> list[float]:
+    """Holm-Bonferroni step-down adjustment (controls family-wise error rate)."""
+    m = len(p_values)
+    order = sorted(range(m), key=lambda i: p_values[i])
+    adjusted = [0.0] * m
+    running_max = 0.0
+    for rank, i in enumerate(order):
+        running_max = max(running_max, (m - rank) * p_values[i])
+        adjusted[i] = min(1.0, running_max)
+    return adjusted
 
 
 def summarize(records: list[EvalRecord]) -> pd.DataFrame:
@@ -248,7 +267,13 @@ def condition_comparison_table(
     conditions: list[str],
     baseline: str = "baseline",
 ) -> pd.DataFrame:
-    """Per-solver Wilcoxon table: is the shift condition's degradation nonzero?"""
+    """Per-solver Wilcoxon table with Holm-Bonferroni correction across all
+    (solver, condition) tests in the family.
+
+    Note: paired n is small in typical workbench matrices (one row per base
+    instance); treat p-values as exploratory even after correction, and report
+    effect sizes alongside.
+    """
     rows = []
     solvers = sorted({r.solver for r in records})
     for solver in solvers:
@@ -258,4 +283,8 @@ def condition_comparison_table(
             deltas = paired_deltas(records, condition, solver, baseline)
             test = one_sample_wilcoxon(deltas)
             rows.append({"solver": solver, "condition": condition, **test})
+    if rows:
+        adjusted = holm_adjust([r["p_value"] for r in rows])
+        for r, p_adj in zip(rows, adjusted, strict=True):
+            r["p_holm"] = p_adj
     return pd.DataFrame(rows)

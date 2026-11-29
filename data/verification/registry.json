@@ -1,0 +1,1562 @@
+{
+  "generated_utc": "2026-11-29T05:04:44Z",
+  "ortools": "9.12.4544",
+  "job_shop_lib": "1.7.2",
+  "orlib_jobshop1_sha256": "7f36d103332f94cfdeb76358e40927a57cfa7a426ebeaabd4de666350c69f028",
+  "summary": {
+    "native_instances": 162,
+    "native_ok": 162,
+    "orlib_parsed": 82,
+    "orlib_semantic_match": 82,
+    "bks_cross_checked": 38,
+    "failures": []
+  },
+  "instances": {
+    "ft06": {
+      "native_ok": true,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "num_jobs": 6,
+      "num_machines": 6,
+      "orlib_match": true,
+      "bks": {
+        "name": "ft06",
+        "best_known": 55,
+        "is_optimal": true,
+        "lower_bound": 55,
+        "source": "Muth & Thompson 1963; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ft10": {
+      "native_ok": true,
+      "matrix_hash": "d240ab6bc0b7913a11e7496c78395f2ee2cbc305b5d74e49571d7db5456caeff",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "ft10",
+        "best_known": 930,
+        "is_optimal": true,
+        "lower_bound": 930,
+        "source": "Muth & Thompson 1963; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ft20": {
+      "native_ok": true,
+      "matrix_hash": "7bc3e520ffd15071ffc2c864ccdd51c2cc95447c7539beae562611a057732201",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "ft20",
+        "best_known": 1165,
+        "is_optimal": true,
+        "lower_bound": 1165,
+        "source": "Muth & Thompson 1963; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "abz5": {
+      "native_ok": true,
+      "matrix_hash": "52d65b97a68af233cdd6ba7c2bbc65429e007d864014e291ba43ce3d8cdbe211",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "abz5",
+        "best_known": 1234,
+        "is_optimal": true,
+        "lower_bound": 1234,
+        "source": "Applegate & Cook; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "abz6": {
+      "native_ok": true,
+      "matrix_hash": "aa8a3ac9cf59b1a129208deebaa2cbdace03fd2be5cd5942c5f19b37c082508e",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "abz6",
+        "best_known": 943,
+        "is_optimal": true,
+        "lower_bound": 943,
+        "source": "Applegate & Cook; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "abz7": {
+      "native_ok": true,
+      "matrix_hash": "0fe003884f3d2ee1b6c2f7a8c4c786596aeb192479f0857048ec79a8c43dc5a3",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "abz8": {
+      "native_ok": true,
+      "matrix_hash": "27694d4ef1c95d7b6488038605592bf872b3fce5d37218e7ba031a843e390a26",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "abz9": {
+      "native_ok": true,
+      "matrix_hash": "22051593437a62b9c2241bc4cd414c4f4c6cdf482636b7111f658c43c8649368",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "la01": {
+      "native_ok": true,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "num_jobs": 10,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la01",
+        "best_known": 666,
+        "is_optimal": true,
+        "lower_bound": 666,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la02": {
+      "native_ok": true,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "num_jobs": 10,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la02",
+        "best_known": 655,
+        "is_optimal": true,
+        "lower_bound": 655,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la03": {
+      "native_ok": true,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "num_jobs": 10,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la03",
+        "best_known": 597,
+        "is_optimal": true,
+        "lower_bound": 597,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la04": {
+      "native_ok": true,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "num_jobs": 10,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la04",
+        "best_known": 590,
+        "is_optimal": true,
+        "lower_bound": 590,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la05": {
+      "native_ok": true,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "num_jobs": 10,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la05",
+        "best_known": 593,
+        "is_optimal": true,
+        "lower_bound": 593,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la06": {
+      "native_ok": true,
+      "matrix_hash": "35cd84097a48baacc44c6f148a92d56fd5fac59c4cec00aa01b67943c3df31b7",
+      "num_jobs": 15,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la06",
+        "best_known": 926,
+        "is_optimal": true,
+        "lower_bound": 926,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la07": {
+      "native_ok": true,
+      "matrix_hash": "08d8e3df23d1f2047fa0a4fe96b8854a347901197fb7698ad7ad580dbe7c88f4",
+      "num_jobs": 15,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la07",
+        "best_known": 890,
+        "is_optimal": true,
+        "lower_bound": 890,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la08": {
+      "native_ok": true,
+      "matrix_hash": "41d051b311a274fc8e95c1943c1680f224284180626844c43444d7d08393f3cf",
+      "num_jobs": 15,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la08",
+        "best_known": 863,
+        "is_optimal": true,
+        "lower_bound": 863,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la09": {
+      "native_ok": true,
+      "matrix_hash": "fb46f102c1aa75e4c121c20997e80b77e448e2d8e36c2095004bdad81a5588bd",
+      "num_jobs": 15,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la09",
+        "best_known": 951,
+        "is_optimal": true,
+        "lower_bound": 951,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la10": {
+      "native_ok": true,
+      "matrix_hash": "0e200de9438ab58bcc6abc2e6eaeeb80348b75893ec3c449c815ee7ae75bab1e",
+      "num_jobs": 15,
+      "num_machines": 5,
+      "orlib_match": true,
+      "bks": {
+        "name": "la10",
+        "best_known": 958,
+        "is_optimal": true,
+        "lower_bound": 958,
+        "source": "Lawrence; jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "la11": {
+      "native_ok": true,
+      "matrix_hash": "7760ea12027d5ed6f94e68d7b7628157ac24662b581f162a300f5f387afcc665",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "orlib_match": true
+    },
+    "la12": {
+      "native_ok": true,
+      "matrix_hash": "7f71b854035f64698ad097f08c1ff36195a9e31a47c2911f2f4da6ebc89844ba",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "orlib_match": true
+    },
+    "la13": {
+      "native_ok": true,
+      "matrix_hash": "c36b6e2088eaf1ba591b35155775af96ac248375e2cf8cd71301bbf70aeb7784",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "orlib_match": true
+    },
+    "la14": {
+      "native_ok": true,
+      "matrix_hash": "a6d8faef0a0c7f227660badba9b73de630cf97ff66ead22f72a1b7fa6704f3de",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "orlib_match": true
+    },
+    "la15": {
+      "native_ok": true,
+      "matrix_hash": "51e9312ac3b15455a005e4acf76c88660a9394140dd918b0c9d199a61f4c7f7e",
+      "num_jobs": 20,
+      "num_machines": 5,
+      "orlib_match": true
+    },
+    "la16": {
+      "native_ok": true,
+      "matrix_hash": "66d7a3ae6eb399654c91a8495ca38259444c438acfa0b1f0c678c79c67b3e0d2",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la17": {
+      "native_ok": true,
+      "matrix_hash": "1dcd5cd0537ef0396f06271f3af589639ffba2bd4860ac981e07ce902fca867f",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la18": {
+      "native_ok": true,
+      "matrix_hash": "3e8ecc81f8cbf16cc04fb53b249ed316ed397bf2c5ef5e211ab298b5c6cde5e9",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la19": {
+      "native_ok": true,
+      "matrix_hash": "4e910c590e43880c9e14e0818b2e7c5d35a43c69bfdae03fbf4a0f385cda0442",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la20": {
+      "native_ok": true,
+      "matrix_hash": "ccd5383d3f2f6596ca596f2053e50676aa70a8d9c5317f5f914ff2b70993c855",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la21": {
+      "native_ok": true,
+      "matrix_hash": "f0a42810fa91abe0a4a2ecaf72860ddf3b343ce3fcec69607e06e29ce7716e48",
+      "num_jobs": 15,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la22": {
+      "native_ok": true,
+      "matrix_hash": "a3f491b80f2ffb2aedd3c79ce71bd6de66434c5077d2792376679e209846cbbe",
+      "num_jobs": 15,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la23": {
+      "native_ok": true,
+      "matrix_hash": "1c5deb04f60d901da5ae91cf6a6c4b5006e40290f38b987c014f6c63c2b4f115",
+      "num_jobs": 15,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la24": {
+      "native_ok": true,
+      "matrix_hash": "57816a57ce1ff803f4d2cd08b7feff68a144618b4254a3193bb9d408fa643f7b",
+      "num_jobs": 15,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la25": {
+      "native_ok": true,
+      "matrix_hash": "4b3be4448247e09f8853269b7515aa767990f49fb7c0b22e9703332c6a72dfa6",
+      "num_jobs": 15,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la26": {
+      "native_ok": true,
+      "matrix_hash": "f4cd6568041552ba92e3c24a854db6736fa2c0347076ee2eb15ef2dcbbfc307f",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la27": {
+      "native_ok": true,
+      "matrix_hash": "5ee9e0ba51082a70533e44d2061245223504287b0831c51c0aafdc33d09f4d5b",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la28": {
+      "native_ok": true,
+      "matrix_hash": "6e3f0e493d1006386116671b50e4bf3d1e28ad3d0067f39be9537f6732023fea",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la29": {
+      "native_ok": true,
+      "matrix_hash": "79f41ee1fd8a5d2883e02e0b212352830c8d55b7b85aafb1596a02c56926a197",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la30": {
+      "native_ok": true,
+      "matrix_hash": "80bb0ebff19bc409f6f6b30135b18e914798d548731cb244d5cecf99221ba489",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la31": {
+      "native_ok": true,
+      "matrix_hash": "6f30d3c5f82037f718016e44c6ad29148d528d249dacd854b872596c4b6ab5a9",
+      "num_jobs": 30,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la32": {
+      "native_ok": true,
+      "matrix_hash": "ec6e56d25d229026d1900db034f2ee5200a2419f8f4dec6cb74d7116a2add09d",
+      "num_jobs": 30,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la33": {
+      "native_ok": true,
+      "matrix_hash": "1bd6e82a50dbf5ebaf502a919a39ef514397b8d6c71abdbc3ad4036238490d23",
+      "num_jobs": 30,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la34": {
+      "native_ok": true,
+      "matrix_hash": "0ebdd400f9376568d06f2b03e33a3784947b385b12dc091fbda9bc5eb490b020",
+      "num_jobs": 30,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la35": {
+      "native_ok": true,
+      "matrix_hash": "cdfe17babe679ee0033d195f31b1d5a87f0372010d5e786cd01512b778681cee",
+      "num_jobs": 30,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "la36": {
+      "native_ok": true,
+      "matrix_hash": "5164912c6bb8bc05b506f7116c261a7a1f0f587f6bfa4e3589b8c41727f08331",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "la37": {
+      "native_ok": true,
+      "matrix_hash": "4c1e859f5ccdd5ef973978e22860ed520fb80af73883bc0f9722c431fa6d5ac8",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "la38": {
+      "native_ok": true,
+      "matrix_hash": "a3afce39ab0b53a34cca254263ab4725414676d1e33973108cea093f0aa524a1",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "la39": {
+      "native_ok": true,
+      "matrix_hash": "dbca54b8c0125e82a7d0c2bda6e1e56cd62fe7575ff12ce6af4500e63d2c3b5a",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "la40": {
+      "native_ok": true,
+      "matrix_hash": "49bd30ecefeecf1e7517ef1db6e561ab31db0c1b63007a7cfeb43869babedcca",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "orb01": {
+      "native_ok": true,
+      "matrix_hash": "cd59056c49f99af80a59e8b7f4c0183d38d416e4906c3cb5374c3e640612d1b3",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "orb01",
+        "best_known": 1059,
+        "is_optimal": true,
+        "lower_bound": 1059,
+        "source": "jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "orb02": {
+      "native_ok": true,
+      "matrix_hash": "027dfc849d792de2502ef8e48c54e6482b7aa631f10e8e3168a9650abf69d13d",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "orb02",
+        "best_known": 888,
+        "is_optimal": true,
+        "lower_bound": 888,
+        "source": "jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "orb03": {
+      "native_ok": true,
+      "matrix_hash": "757e70d0ff54d84c1852eba238f379ecc41885a980976778679c1f1b16aa94c2",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "orb03",
+        "best_known": 1005,
+        "is_optimal": true,
+        "lower_bound": 1005,
+        "source": "jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "orb04": {
+      "native_ok": true,
+      "matrix_hash": "44301ab07f701d945527ea3ca5b097309e18e4b050e17fc3bfb02f971c89fa18",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "orb04",
+        "best_known": 1005,
+        "is_optimal": true,
+        "lower_bound": 1005,
+        "source": "jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "orb05": {
+      "native_ok": true,
+      "matrix_hash": "f2de4ff2e17914906533a489c9de1eeed953de9275b97ffcb02d00af8089ffb4",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "orb05",
+        "best_known": 887,
+        "is_optimal": true,
+        "lower_bound": 887,
+        "source": "jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "orb06": {
+      "native_ok": true,
+      "matrix_hash": "4b88551147a8ff8440e3af2c74a4633a28a51035852c28236a54799765823954",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "orb07": {
+      "native_ok": true,
+      "matrix_hash": "1d9b29aef1614e466f1e9550255280786bc78ff3fc61c94d47584d9f9c5c3951",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "orb08": {
+      "native_ok": true,
+      "matrix_hash": "28883220f97e686600c41b7000803435d8ac5737cdf1a771c75016648385a493",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "orb09": {
+      "native_ok": true,
+      "matrix_hash": "2326004ca7615d2b57bd734fd6b10d3d1ceaf44835dd06d844fd89484551c696",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "orb10": {
+      "native_ok": true,
+      "matrix_hash": "2abc4a63537266c68fe2a82420716d37a22c6f9705ef29f463574c33d0b3bbe3",
+      "num_jobs": 10,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv01": {
+      "native_ok": true,
+      "matrix_hash": "dcba364092b5c3c41b90bdacda008457edcc88d1fd737a6661ddae44d4c2a87b",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "swv01",
+        "best_known": 1407,
+        "is_optimal": true,
+        "lower_bound": 1407,
+        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "swv02": {
+      "native_ok": true,
+      "matrix_hash": "254a493264900eb3803486a0cee507a90ef4c9ecc8e26bf3f07a7bf8858e68d5",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "swv02",
+        "best_known": 1475,
+        "is_optimal": true,
+        "lower_bound": 1475,
+        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "swv03": {
+      "native_ok": true,
+      "matrix_hash": "554aa52c7565fef4d49e0e132e77ce5c0213ce96c7096233015595449b531d04",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "swv03",
+        "best_known": 1398,
+        "is_optimal": true,
+        "lower_bound": 1398,
+        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "swv04": {
+      "native_ok": true,
+      "matrix_hash": "e11561b9e2af292e59684f28e26d3c47c8e5863633b44689fdc0a86bd3275b7e",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "swv04",
+        "best_known": 1464,
+        "is_optimal": true,
+        "lower_bound": 1464,
+        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "swv05": {
+      "native_ok": true,
+      "matrix_hash": "f581fa70ecc1ff213e1b8076d0a3ce35eadc01139500644d007df7ee2ef85b93",
+      "num_jobs": 20,
+      "num_machines": 10,
+      "orlib_match": true,
+      "bks": {
+        "name": "swv05",
+        "best_known": 1424,
+        "is_optimal": true,
+        "lower_bound": 1424,
+        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "swv06": {
+      "native_ok": true,
+      "matrix_hash": "176473acd08d1d01c9577fe8c29784783f462c9a45d359390cb9617e2a89ca75",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "swv07": {
+      "native_ok": true,
+      "matrix_hash": "3ec2dc4b058b1d722a69a2c3c8fc2fe2948b1d23f929d7abc9efbb5bdfe9da31",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "swv08": {
+      "native_ok": true,
+      "matrix_hash": "206b1c4872d6bb56ae64e9f2ff6e88c7b0df82922cc45a19cbdd2ff91e70e214",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "swv09": {
+      "native_ok": true,
+      "matrix_hash": "b1a70a2ee8611218c30694fd401d8bffa7ad00915106be77242eb75cd6a239f8",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "swv10": {
+      "native_ok": true,
+      "matrix_hash": "82491c909cdcd6e1147a35c28f58b7cbfd70ac660ee779712e317f2eaf61a2ca",
+      "num_jobs": 20,
+      "num_machines": 15,
+      "orlib_match": true
+    },
+    "swv11": {
+      "native_ok": true,
+      "matrix_hash": "f1c6262fdec23ab639ae9cfd5808d50712ce54f41da359402541b3b0d4eb05bf",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv12": {
+      "native_ok": true,
+      "matrix_hash": "421782037c03ba0bfb85019cd62b12f851e26c42a153cb02dc9a71b3244a5235",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv13": {
+      "native_ok": true,
+      "matrix_hash": "27c77ac7b064ac3467c0896fdadd4a110729c81aeb5156378d30a6f7ad33c8fb",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv14": {
+      "native_ok": true,
+      "matrix_hash": "113af96caf3a1a245c4e2a8d7c62ae49f86ee552d79f1a8b99df7462c1472488",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv15": {
+      "native_ok": true,
+      "matrix_hash": "292af27ee6840a8fc48e89f64bb02c549b94f6662cf6d590fc7c525977641185",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv16": {
+      "native_ok": true,
+      "matrix_hash": "3e5ae7aff14798058433335454acdbcd769f3e481ea1981b10093fa4647c3830",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv17": {
+      "native_ok": true,
+      "matrix_hash": "84f5e2cc765ecd56500f894e7ee2ef8db323f085319b6ab640db75b2f5280485",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv18": {
+      "native_ok": true,
+      "matrix_hash": "96d16077d233415202a6c646b2dc7a8f3091fc3472577d966cb520edcc65f3cd",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv19": {
+      "native_ok": true,
+      "matrix_hash": "2306467ce28826500f46c70854caa4f4f805165da270095573c3c497ab33a9e3",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "swv20": {
+      "native_ok": true,
+      "matrix_hash": "d339ac34568ae5e1331e6328a6a3c68274db60b5f73398fa975924e9f765dd2d",
+      "num_jobs": 50,
+      "num_machines": 10,
+      "orlib_match": true
+    },
+    "yn1": {
+      "native_ok": true,
+      "matrix_hash": "28ab7cf025fb6767ce5a9cb0bf39d8a37b51d819b7e1821db4fa3d3bbec5e890",
+      "num_jobs": 20,
+      "num_machines": 20,
+      "orlib_match": true,
+      "bks": {
+        "name": "yn1",
+        "best_known": 884,
+        "is_optimal": true,
+        "lower_bound": 884,
+        "source": "jjvh archive",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "yn2": {
+      "native_ok": true,
+      "matrix_hash": "f107936ddb88af51ea045041f02005999761a25b8abb55a0642c42f910c123a1",
+      "num_jobs": 20,
+      "num_machines": 20,
+      "orlib_match": true,
+      "bks": {
+        "name": "yn2",
+        "best_known": 904,
+        "is_optimal": false,
+        "lower_bound": 870,
+        "source": "jjvh archive (LB 870)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "yn3": {
+      "native_ok": true,
+      "matrix_hash": "ba52ae809c03003320ae6f6ea5f9820d310e346d3c65695be845f430dba17e5e",
+      "num_jobs": 20,
+      "num_machines": 20,
+      "orlib_match": true,
+      "bks": {
+        "name": "yn3",
+        "best_known": 892,
+        "is_optimal": false,
+        "lower_bound": 859,
+        "source": "jjvh archive (LB 859)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "yn4": {
+      "native_ok": true,
+      "matrix_hash": "262d026f0ebd4568a746012b187aa1dd0bc708b29e5600ddf013d537f215e838",
+      "num_jobs": 20,
+      "num_machines": 20,
+      "orlib_match": true
+    },
+    "ta01": {
+      "native_ok": true,
+      "matrix_hash": "fa31a659f77a526e3125c300a410d2f0062b6a5234e30c76d3b9886fe9c9f08d",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta01",
+        "best_known": 1231,
+        "is_optimal": true,
+        "lower_bound": 1231,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta02": {
+      "native_ok": true,
+      "matrix_hash": "33200c04ce2eeb585c47da4af6c413cf34d4d91f13b741403cd4d90d9c6fb70e",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta02",
+        "best_known": 1244,
+        "is_optimal": true,
+        "lower_bound": 1244,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta03": {
+      "native_ok": true,
+      "matrix_hash": "37788907131bce420d8012a6e643fef8ad35c378b112140bfc71ad8746dc1b7d",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta03",
+        "best_known": 1218,
+        "is_optimal": true,
+        "lower_bound": 1218,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta04": {
+      "native_ok": true,
+      "matrix_hash": "b125a5d10dfb991d32b56014c8dd0ab53c76e1b7b1a5d4d6544c25f1d238b768",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta04",
+        "best_known": 1175,
+        "is_optimal": true,
+        "lower_bound": 1175,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta05": {
+      "native_ok": true,
+      "matrix_hash": "a2eb39cdf861318693a294fb0cadec9d0c63ecd041a1aa0834c6d7fc46f8b8de",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta05",
+        "best_known": 1224,
+        "is_optimal": true,
+        "lower_bound": 1224,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta06": {
+      "native_ok": true,
+      "matrix_hash": "579aa0a0489626839d0ecd920c84cca501c7bb185fc024233dc9b1702b6dca5e",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta06",
+        "best_known": 1238,
+        "is_optimal": true,
+        "lower_bound": 1238,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta07": {
+      "native_ok": true,
+      "matrix_hash": "813c58432ff21a43098dde1b3ec071b88ca1bcd022d687e029e0bc13b2d5b853",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta07",
+        "best_known": 1227,
+        "is_optimal": true,
+        "lower_bound": 1227,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta08": {
+      "native_ok": true,
+      "matrix_hash": "7b15621ac835b839a1b90f2e51da491c1c5cb7d0c8fae2474d9eb34672bf40fe",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta08",
+        "best_known": 1217,
+        "is_optimal": true,
+        "lower_bound": 1217,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta09": {
+      "native_ok": true,
+      "matrix_hash": "1a799ee6e6665d9de6f3ccdb708cbe44e694a8245b28075f75e45f579e9bf57d",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta09",
+        "best_known": 1274,
+        "is_optimal": true,
+        "lower_bound": 1274,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta10": {
+      "native_ok": true,
+      "matrix_hash": "74ebf04e1aff319521b4bca6dfd1f2368e647b064abdf21e133d914326e7c900",
+      "num_jobs": 15,
+      "num_machines": 15,
+      "bks": {
+        "name": "ta10",
+        "best_known": 1241,
+        "is_optimal": true,
+        "lower_bound": 1241,
+        "source": "Taillard best_lb_up.txt + jjvh archive (LB=UB)",
+        "cross_checked": true,
+        "cross_check_fields": [
+          "optimum",
+          "lower_bound",
+          "upper_bound"
+        ]
+      }
+    },
+    "ta11": {
+      "native_ok": true,
+      "matrix_hash": "1f6b573fa612afbcb1a8999e0b634ef66436df71691935133468799f2ffd2a09",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta12": {
+      "native_ok": true,
+      "matrix_hash": "3ae8d5af54ecebd601ea02f6b1b3a03c792cc3ebc964328758e7cf8c268d01b2",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta13": {
+      "native_ok": true,
+      "matrix_hash": "af331dd0ae99b74a76cec3d46501114e37935767cec4c75570c539961424e27a",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta14": {
+      "native_ok": true,
+      "matrix_hash": "13ec2afc3256c0d319e1ff5b4b9fa6c20032994f4a3eef9fc45b0da7359bba4e",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta15": {
+      "native_ok": true,
+      "matrix_hash": "fc27cce4a9a7c093477270eb14f04bc05661febaf881f670b8bb479d00cc942a",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta16": {
+      "native_ok": true,
+      "matrix_hash": "95adde8c233b977e485fddf1c151adbc4f3c06b0623bcc713b10d5628f3690aa",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta17": {
+      "native_ok": true,
+      "matrix_hash": "05dc8982d467d56bf81544164c79a0e228fef2e5970883e3530b2091023d1354",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta18": {
+      "native_ok": true,
+      "matrix_hash": "2d0a9e8d3fbb17d9c7d3d05af1f48857166ca7d349d47d87f70e4f39e383feff",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta19": {
+      "native_ok": true,
+      "matrix_hash": "22414b40e5e25f7ee67778ddd7dddb14c3ccb8985a426856c47292629dd943f7",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta20": {
+      "native_ok": true,
+      "matrix_hash": "6b93e950fea7dac851c6e2c1d439deef94e01b14bf3d45d111e3dda0f93c6211",
+      "num_jobs": 20,
+      "num_machines": 15
+    },
+    "ta21": {
+      "native_ok": true,
+      "matrix_hash": "63b05279e43d7be5a267b0c9b839299d4f1e1e5340c3d74437f16460447bebbc",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta22": {
+      "native_ok": true,
+      "matrix_hash": "b039987535aa4885eda05f0caa61e56b548402b9a2fc45a2d086b679d6aecf97",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta23": {
+      "native_ok": true,
+      "matrix_hash": "587ec35cb56f1422258f0f6295864f4eeb2fe075384015053a7449bd6f7d5a52",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta24": {
+      "native_ok": true,
+      "matrix_hash": "8155ea10a8e88f0b55914fd82e369135339e3d59b4cf081a013345d4a3614e3f",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta25": {
+      "native_ok": true,
+      "matrix_hash": "6b694bbfadb41389013b432d1d37763382337fa702f70593b9ba4c167ab13927",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta26": {
+      "native_ok": true,
+      "matrix_hash": "dfe3e95e93f7284931d8082bae248169cfdfe7ee8ee7a94f029899b2f20f2c36",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta27": {
+      "native_ok": true,
+      "matrix_hash": "87377fead74e982c5460406e68ad10026800303de952915db4f6275cf4176381",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta28": {
+      "native_ok": true,
+      "matrix_hash": "b7454c7e3ccffb0bafe9f8ebb6bd264020d06f2781b61971211c79743ecd0b9d",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta29": {
+      "native_ok": true,
+      "matrix_hash": "d59d093a2dbc8c122dfb0a1a272adee9a5c7661475aaa208a33a45572549a5f9",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta30": {
+      "native_ok": true,
+      "matrix_hash": "d3775e713f56e278fddff804351a87c634d624f79e8f58194d29b11eef831120",
+      "num_jobs": 20,
+      "num_machines": 20
+    },
+    "ta31": {
+      "native_ok": true,
+      "matrix_hash": "a90283896cd35229908dfb688b4f61bf10415cd9dec9d781ac54a3a63293ed29",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta32": {
+      "native_ok": true,
+      "matrix_hash": "3fb3df174b041789b49af8232cbb6c317cc53038a8f588d34ceee7c8acb19b00",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta33": {
+      "native_ok": true,
+      "matrix_hash": "fe9c32e06b1b66e8a21c8b0911c44f34e629ca5ed66c14215c9514088dfd12e6",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta34": {
+      "native_ok": true,
+      "matrix_hash": "9c6f3b02b5bea8f2922c4cb79d915b4bb223ef7e75389748db2ae0db8406ef20",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta35": {
+      "native_ok": true,
+      "matrix_hash": "374ac8bcf25670be172d7d7dc519adc5e7525e98792c45a71bb9aedf6822674f",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta36": {
+      "native_ok": true,
+      "matrix_hash": "73ae9d759a5eed4fd7ac87bae200ea9909e5cb904e39b58e7fc5d7879e98401e",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta37": {
+      "native_ok": true,
+      "matrix_hash": "4ecb7a84c598e8aee0da9ee0a6fd4e6bcbcfd7f1f88e4d2901f44eb44f3acdf5",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta38": {
+      "native_ok": true,
+      "matrix_hash": "61d8c7bb42dfa66e360f13f636d97c8d740fcbad47864a9768179ceb7662116a",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta39": {
+      "native_ok": true,
+      "matrix_hash": "4ba391603c3138f616f22a2c13b128c883139d8a2eaefd7be487e6ee014be9cb",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta40": {
+      "native_ok": true,
+      "matrix_hash": "357467537f54fdf6ad29dee35124fba8b4e586d35dd84abcb17c657b9a204c55",
+      "num_jobs": 30,
+      "num_machines": 15
+    },
+    "ta41": {
+      "native_ok": true,
+      "matrix_hash": "8270c81b7fba143f3bb3bba19f8bd8f437c23e58b7dbf0a8f228b961fe4fcb50",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta42": {
+      "native_ok": true,
+      "matrix_hash": "0001d02c87147d3248ab396eb5c92da103d8438684841b478bbe9479751bbdf4",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta43": {
+      "native_ok": true,
+      "matrix_hash": "e695d966a78226c7335ff20d9a94a2e79e402957f24a8a25e14b99355972f372",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta44": {
+      "native_ok": true,
+      "matrix_hash": "c3ef85c956e8c302becbdb4cbfbd814bf9ed6a343b3faa01b90d6cec0f4243db",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta45": {
+      "native_ok": true,
+      "matrix_hash": "641062b38cf7844309cb183ebc3e8f28e26aaedaf6ca162f63badded4f37e397",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta46": {
+      "native_ok": true,
+      "matrix_hash": "70fc49edfd4a44c07051112a843229839049cf986f4009ec6a26bc20fcb6f77c",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta47": {
+      "native_ok": true,
+      "matrix_hash": "9e3d1f1530f7e4ead617b98277cb756be62a97ff6bd87301e23eb589cd78c744",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta48": {
+      "native_ok": true,
+      "matrix_hash": "99998fd2bdf4df7458f110fe98792d2e40e5485f2f73eaaf75947be118c61153",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta49": {
+      "native_ok": true,
+      "matrix_hash": "e17c32211af5260c9910e11a2f856c31e8abb6c84695357c39e5ccf5330eef70",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta50": {
+      "native_ok": true,
+      "matrix_hash": "e2743551037c3f65e29b072f522ccc6d640bdbf52ce73907a492538f497cc045",
+      "num_jobs": 30,
+      "num_machines": 20
+    },
+    "ta51": {
+      "native_ok": true,
+      "matrix_hash": "acf9f04ef649573f1b125abfa29fad3bf1e161907af83ee21dd616dc2366a0cd",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta52": {
+      "native_ok": true,
+      "matrix_hash": "fd263ae5f50d7794f6b62419a7fe39fdaadbe8dd7fe15ae30d9bf50ec68847e6",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta53": {
+      "native_ok": true,
+      "matrix_hash": "68799eefff2d033929b900b5a3c90a3cfd24af618c130a1961f1a4c628c82557",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta54": {
+      "native_ok": true,
+      "matrix_hash": "de0eaccfedf6fb3e2c3f168cba897efda4a2a28bf93388b13a212024fa56d8f4",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta55": {
+      "native_ok": true,
+      "matrix_hash": "83aea882f59c66678dea9213ba46512d2be5e7a226b66420bc53e30a5cb0f0bb",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta56": {
+      "native_ok": true,
+      "matrix_hash": "6e78caabaeecc8b5873fb074710141240d0cc6c38c1a78b5c3c3be925258a133",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta57": {
+      "native_ok": true,
+      "matrix_hash": "af54d4740297c401358d87ab55ac5d45562f6a2e11164a0a7e8b202c8a0b9b4f",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta58": {
+      "native_ok": true,
+      "matrix_hash": "1dd3933b9e7f8c0f0d6c513eaf7b69aa2e2cf212c19a176c784eb62194d51514",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta59": {
+      "native_ok": true,
+      "matrix_hash": "cc6a1064b77d6bb36cbd50981b11f7244df643e4500286db2f055d1de94f9848",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta60": {
+      "native_ok": true,
+      "matrix_hash": "0aabc00e4cf1774758c52454cc2462430157fd54d7a25736406789a4802215e6",
+      "num_jobs": 50,
+      "num_machines": 15
+    },
+    "ta61": {
+      "native_ok": true,
+      "matrix_hash": "1c4d1b5c38a83f02f490cd4bb39d1ae20d4b3dec7dc6a472ffe42daa72597ad1",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta62": {
+      "native_ok": true,
+      "matrix_hash": "f64b92ccb1d068f8ab7c7a10406c5ffbbd275caa8a7beda18dfdb1e7b96f8ac3",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta63": {
+      "native_ok": true,
+      "matrix_hash": "4f57e1e3adbc37b6e83d803c2363d3d64051217f4c8230d0871dc49dd883c64d",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta64": {
+      "native_ok": true,
+      "matrix_hash": "d720c4f257c22cdadf600efbcfb28b00a1f4bb74d624c91585612698ab42a0f2",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta65": {
+      "native_ok": true,
+      "matrix_hash": "aa48901a30ab589fdda4f30f5e4c61610b857cef6274bae53b78533eb9883843",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta66": {
+      "native_ok": true,
+      "matrix_hash": "dc1f991c5d66a8d1fe5b345e74b33284343e1f8475c3b556bdd514527876b6cc",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta67": {
+      "native_ok": true,
+      "matrix_hash": "b5bf4ff3f9a55b8bb815d96bb461dbdc19ad99018ac635ebbfa3eae7dc1d341b",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta68": {
+      "native_ok": true,
+      "matrix_hash": "87d77e4cf10525a85ada813a419459d062979e05489040f92fb806d2986dc517",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta69": {
+      "native_ok": true,
+      "matrix_hash": "19b9e3dc87b9df894064cffd2dda544e0f5371bec65fff17afeb01ebeb63d88c",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta70": {
+      "native_ok": true,
+      "matrix_hash": "64c5e810e1e2e6de3d276e9782c6868948c6a0c894dad4b8943a02b9b54508d2",
+      "num_jobs": 50,
+      "num_machines": 20
+    },
+    "ta71": {
+      "native_ok": true,
+      "matrix_hash": "a0d9ef58d902b36711b914bc15e26e9e2e1924ad4ea1ef366f96f5fe5848c19b",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta72": {
+      "native_ok": true,
+      "matrix_hash": "91b79db88970806d2efe7cae29d6b02fb17b11e09d8918b5335b0b15c8db8d95",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta73": {
+      "native_ok": true,
+      "matrix_hash": "eae8f97ce8229ae2ff6eaf35933ca226ab48db5debd87c98f24f10637fb1bcdc",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta74": {
+      "native_ok": true,
+      "matrix_hash": "6b05ce11a84cee2c82a9c06d58b361e68bc7f65f279ea5fb9ff2fb6f960d4782",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta75": {
+      "native_ok": true,
+      "matrix_hash": "f70d57ecbd7bf8373f2ffa10cacaba2c6e641fc1ce1e88f26e4159302b9bf190",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta76": {
+      "native_ok": true,
+      "matrix_hash": "313e8bf978d518ed9680d8469d084df20ca1549f8fd3ab16a75391260adff52a",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta77": {
+      "native_ok": true,
+      "matrix_hash": "69ee2d780fd8c705d227220cf4651a7c58c102dc73035b19b043ece04b70606e",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta78": {
+      "native_ok": true,
+      "matrix_hash": "5fc8d340427445d3d5c63b32215f30d430b431e9aac749f6580d9ef6e07d67ae",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta79": {
+      "native_ok": true,
+      "matrix_hash": "dff34ecc8badef64fc05573791767ce2d5a37f31acceb3269a4c4c9e4dd9459c",
+      "num_jobs": 100,
+      "num_machines": 20
+    },
+    "ta80": {
+      "native_ok": true,
+      "matrix_hash": "6fc1860db8f21382060dc6c581a14001964dbb36e08034d658428e64ad6798c6",
+      "num_jobs": 100,
+      "num_machines": 20
+    }
+  }
+}

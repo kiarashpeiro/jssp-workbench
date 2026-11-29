@@ -102,9 +102,23 @@ def make_record(
         environment=capture_environment(),
         bks=bks,
     )
+    lock_hash = requirements_lock_sha256(repo_dir)
+    if lock_hash:
+        record.environment["requirements_lock_sha256"] = lock_hash
     if docker_image_digest:
         record.environment["docker_image_digest"] = docker_image_digest
     return record
+
+
+def requirements_lock_sha256(repo_dir: Path | None = None) -> str | None:
+    """sha256 of the committed requirements.lock (ties rows to the pinned env)."""
+    base = repo_dir or Path(__file__).resolve().parent.parent.parent
+    lock = base / "requirements.lock"
+    if not lock.exists():
+        return None
+    import hashlib
+
+    return hashlib.sha256(lock.read_bytes()).hexdigest()
 
 
 def append_record(path: Path, record: LeaderboardRecord) -> None:

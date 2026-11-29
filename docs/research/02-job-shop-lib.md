@@ -451,7 +451,7 @@ from job_shop_lib import JobShopInstance
 ft06 = load_benchmark_instance("ft06")
 print(ft06.name, ft06.num_jobs, ft06.num_machines, ft06.metadata["optimum"])  # ft06 6 6 55
 
-ta01 = load_benchmark_instance("ta01")            # Taillard 20x20
+ta01 = load_benchmark_instance("ta01")            # Taillard 15x15
 all_ta = load_benchmark_group("ta")               # list of ta01..ta80
 
 # From a local Taillard-format file:

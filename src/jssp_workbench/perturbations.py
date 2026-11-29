@@ -43,8 +43,10 @@ def scale_machine_durations(
     """Scale durations of operations on ``machines`` (default: all) by ``scale``.
 
     ``scale > 1`` raises load on those machines; ``scale < 1`` lowers it.
-    Rounding is deterministic (integers preserve classical JSSP format);
-    zero-duration operations stay zero (orb07 quirk).
+    Rounding rule (part of the seeded protocol): ``floor(d * scale + 0.5)`` —
+    round-half-up, NOT Python's banker's ``round()`` — so results are stable
+    across platforms and the rule is reproducible from the docs alone.
+    Zero-duration operations stay zero (orb07 quirk).
     """
     machines = machines if machines is not None else list(range(instance.num_machines))
     selected = set(machines)
@@ -55,7 +57,7 @@ def scale_machine_durations(
         durs = instance.duration_matrix[j]
         new_durations.append(
             [
-                max(0, int(round(d * scale))) if m in selected else d
+                math.floor(d * scale + 0.5) if m in selected else d
                 for m, d in zip(machs, durs, strict=True)
             ]
         )
@@ -81,14 +83,15 @@ def split_machines(
     """Split each machine in ``machine_ids`` into two machines (count +1 per split).
 
     Load is redistributed: with ``rng`` (seeded → reproducible), each job's
-    operation on a split machine moves to the new machine with probability 0.5;
-    without ``rng`` the assignment is deterministic (odd-indexed jobs move).
-    Durations are unchanged, so total work is preserved. Jobs holding more than
-    one operation on a split machine alternate between the two (and are rejected
-    only when that would break the visit-each-machine-once constraint).
+    single operation on a split machine moves to the new machine with
+    probability 0.5; without ``rng`` the assignment is deterministic
+    (odd-indexed jobs move). Durations are unchanged, so total work is
+    preserved. Jobs holding more than one operation on a split machine are
+    rejected (the visit-each-machine-once constraint must survive).
     """
     num_machines = instance.num_machines
     new_id_offset = num_machines
+    machine_id_set = set(machine_ids)
     out_machines: list[list[int]] = []
     out_durations: list[list[int]] = []
 
@@ -106,20 +109,10 @@ def split_machines(
     for j in range(instance.num_jobs):
         row_m: list[int] = []
         row_d: list[int] = []
-        counter: dict[int, int] = {}
         for mid, d in zip(instance.machines_matrix[j], instance.duration_matrix[j], strict=True):
-            if mid in set(machine_ids):
-                k = counter.get(mid, 0)
-                counter[mid] = k + 1
-                new_mid = new_id_offset + machine_ids.index(mid)
-                if k % 2 == 0:
-                    # First (or only) op of this job on this machine: move it to
-                    # the new machine half of the time; otherwise keep it here.
-                    move = rng.random() < 0.5 if rng is not None else (j % 2 == 1)
-                    if not move:
-                        new_mid = mid
-                else:
-                    new_mid = mid  # subsequent ops alternate back
+            if mid in machine_id_set:
+                move = rng.random() < 0.5 if rng is not None else (j % 2 == 1)
+                new_mid = new_id_offset + machine_ids.index(mid) if move else mid
             else:
                 new_mid = mid
             row_m.append(new_mid)

@@ -20,7 +20,7 @@ def test_bks_table_known_values() -> None:
     assert bks_for("ft06")["best_known"] == 55
     assert bks_for("ft06")["is_optimal"] is True
     assert bks_for("ta01")["best_known"] == 1231
-    assert bks_for("ta01")["is_optimal"] is False
+    assert bks_for("ta01")["is_optimal"] is True  # judge-verified: Taillard LB=UB
     assert bks_for("yn2")["lower_bound"] == 870
     assert bks_for("la40")["best_known"] is None  # not in the verified table
 
@@ -107,3 +107,42 @@ def test_record_dataclass_defaults() -> None:
         gap_to_bks_pct=None,
     )
     assert r.params == {} and r.versions == {} and r.environment == {} and r.bks == {}
+
+
+def test_bks_flags_consistent_with_native_optima() -> None:
+    """Every table entry whose native metadata proves optimality must be flagged."""
+    from jssp_workbench.bks import BKS_TABLE
+    from jssp_workbench.instance_io import load_native
+
+    for name in BKS_TABLE:
+        try:
+            inst = load_native(name)
+        except Exception:  # noqa: BLE001 — name may not exist in this jl version
+            continue
+        opt = inst.metadata.get("optimum")
+        ub = inst.metadata.get("upper_bound")
+        if opt is not None and ub is not None and opt == ub:
+            assert BKS_TABLE[name][1] is True, f"{name} is proven optimal but flagged False"
+
+
+def test_bks_cross_check_contradictions_raise() -> None:
+    with pytest.raises(ValueError, match="mismatch"):
+        bks_for("ft06", native_metadata={"optimum": 999, "upper_bound": 999, "lower_bound": 999})
+    with pytest.raises(ValueError, match="lower_bound"):
+        bks_for("ft06", native_metadata={"lower_bound": 999})
+    with pytest.raises(ValueError, match="upper_bound"):
+        bks_for("ft06", native_metadata={"upper_bound": 54})
+
+
+def test_bks_cross_check_advisory_ub_is_not_contradiction() -> None:
+    # A loose/older upper bound is not a data incident: BKS <= UB still holds.
+    bks = bks_for("ft06", native_metadata={"upper_bound": 99999})
+    assert bks["cross_checked"] is True
+    assert bks["cross_check_fields"] == ["upper_bound"]
+
+
+def test_bks_no_table_entry_falls_back_to_native() -> None:
+    inst = load_native("la40")  # la40 is not in the verified table
+    bks = bks_for("la40", native_metadata=inst.metadata)
+    assert bks["best_known"] == inst.metadata["optimum"]
+    assert bks["source"].startswith("job_shop_lib")

@@ -37,6 +37,10 @@ app = FastAPI(
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 
 
+MAX_UPLOAD_CHARS = 200_000  # ~ protects the API from pathological payloads
+MAX_OPS_FOR_RACE = 10_000  # keeps interactive CP-SAT runs bounded
+
+
 class RaceRequest(BaseModel):
     instance_name: str | None = None
     upload_text: str | None = Field(default=None, description="Taillard-format instance text")
@@ -98,12 +102,22 @@ def instances() -> dict[str, Any]:
 @app.post("/api/race")
 def race(req: RaceRequest) -> dict[str, Any]:
     """Race dispatch rules and CP-SAT on one instance; every schedule validated."""
+    if req.upload_text and len(req.upload_text) > MAX_UPLOAD_CHARS:
+        raise HTTPException(status_code=413, detail="upload too large")
+    rules = [r for r in req.rules if r in ("spt", "mwkr", "random")]
+    if req.rules and not rules:
+        raise HTTPException(status_code=400, detail=f"unknown rules {req.rules!r}")
+    if not rules and not req.with_cp_sat:
+        raise HTTPException(status_code=400, detail="select at least one solver to race")
     inst = resolve_instance(req)
+    if inst.num_jobs * sum(len(row) for row in inst.machines_matrix) > MAX_OPS_FOR_RACE:
+        raise HTTPException(
+            status_code=400,
+            detail="instance too large for an interactive race; use the CLI harness",
+        )
     results: list[dict[str, Any]] = []
 
-    for rule in req.rules:
-        if rule not in ("spt", "mwkr", "random"):
-            raise HTTPException(status_code=400, detail=f"unknown rule {rule!r}")
+    for rule in rules:
         result = solve_with_rule(inst, rule, "giffler-thompson", seed=0)
         results.append(_result_payload(result.solver, result, inst))
 

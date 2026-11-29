@@ -11,7 +11,10 @@ three independent legs before use:
    carrying ``optimum`` / ``lower_bound`` / ``upper_bound`` / ``reference`` metadata.
 
 Verification is *semantic*: instances are compared via their machine and duration
-matrices (never via raw file bytes, since sources differ in formatting).
+matrices (never via raw file bytes, since sources differ in formatting). The
+full three-way comparison runs via ``scripts/verify_data.py``; its output
+(``data/verification/registry.json``) is committed as an artifact, and the
+OR-Library fetch is integrity-pinned by sha256.
 
 Format notes (verified empirically against the live files):
 
@@ -36,6 +39,10 @@ from pathlib import Path
 ORLIB_JOBSHOP1_URL = "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop1.txt"
 ORLIB_JOBSHOP2_URL = "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop2.txt"
 JJVH_BASE_URL = "http://jobshop.jjvh.nl/index.php"
+
+# Integrity pin for the OR-Library file (sha256 of the file fetched 2026-11-29;
+# OR-Library is MIT-licensed, Beasley 2010). fetch_url raises on mismatch.
+ORLIB_JOBSHOP1_SHA256 = "7f36d103332f94cfdeb76358e40927a57cfa7a426ebeaabd4de666350c69f028"
 
 ORLIB_FAMILIES: dict[str, int] = {
     "ft": 3,
@@ -312,28 +319,39 @@ def load_native(name: str) -> InstanceData:
     )
 
 
-def fetch_url(url: str, cache_path: Path, timeout: int = 60) -> Path:
-    """Download ``url`` into ``cache_path`` (skips re-download when present)."""
+def fetch_url(
+    url: str, cache_path: Path, timeout: int = 60, expected_sha256: str | None = None
+) -> Path:
+    """Download ``url`` into ``cache_path`` (skips re-download when present).
+
+    When ``expected_sha256`` is given, the cached/downloaded bytes are verified
+    against it (integrity pin for provenance-critical sources).
+    """
     if cache_path.exists():
-        return cache_path
-    cache_path.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(url, headers={"User-Agent": "jssp-workbench/0.1"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        if resp.status != 200:
-            raise RuntimeError(f"HTTP {resp.status} for {url}")
-        data = resp.read()
-    cache_path.write_bytes(data)
+        data = cache_path.read_bytes()
+    else:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        req = urllib.request.Request(url, headers={"User-Agent": "jssp-workbench/0.1"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            if resp.status != 200:
+                raise RuntimeError(f"HTTP {resp.status} for {url}")
+            data = resp.read()
+        cache_path.write_bytes(data)
+    if expected_sha256 is not None:
+        if hashlib.sha256(data).hexdigest() != expected_sha256:
+            raise RuntimeError(
+                f"integrity check failed for {url}: content does not match the "
+                f"pinned sha256; the source may have changed or been tampered with"
+            )
     return cache_path
 
 
-def load_jobshop1(cache_dir: Path, url: str = ORLIB_JOBSHOP1_URL) -> dict[str, InstanceData]:
-    """Fetch (or reuse cached) ``jobshop1.txt`` and parse all instances."""
-    path = fetch_url(url, cache_dir / "jobshop1.txt")
+def load_jobshop1(
+    cache_dir: Path, url: str = ORLIB_JOBSHOP1_URL, sha256: str = ORLIB_JOBSHOP1_SHA256
+) -> dict[str, InstanceData]:
+    """Fetch (or reuse cached) ``jobshop1.txt`` — sha256-pinned — and parse it."""
+    path = fetch_url(url, cache_dir / "jobshop1.txt", expected_sha256=sha256)
     return parse_jobshop1(path.read_text(encoding="utf-8"))
-
-
-def file_sha256(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def compare_matrices(a: InstanceData, b: InstanceData) -> bool:

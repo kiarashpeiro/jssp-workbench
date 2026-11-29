@@ -1,5 +1,6 @@
 """OOD perturbations, breakdown scheduling, and paired statistics."""
 
+import math
 import random
 
 import pytest
@@ -8,6 +9,7 @@ from jssp_workbench.evaluation import (
     SolverSpecs,
     baseline_condition,
     breakdown_condition,
+    holm_adjust,
     one_sample_wilcoxon,
     paired_deltas,
     rank_biserial,
@@ -31,7 +33,7 @@ def test_utilization_scale_all_changes_every_duration() -> None:
     out = scale_machine_durations(inst, 1.25)
     for j in range(inst.num_jobs):
         for k in range(inst.num_machines):
-            expected = int(round(inst.duration_matrix[j][k] * 1.25))
+            expected = math.floor(inst.duration_matrix[j][k] * 1.25 + 0.5)
             assert out.duration_matrix[j][k] == expected
     out.validate()
 
@@ -43,7 +45,8 @@ def test_utilization_scale_subset_touches_only_selected_machines() -> None:
         for k in range(inst.num_machines):
             mid = inst.machines_matrix[j][k]
             if mid == 0:
-                assert out.duration_matrix[j][k] == int(round(inst.duration_matrix[j][k] * 1.5))
+                expected = math.floor(inst.duration_matrix[j][k] * 1.5 + 0.5)
+                assert out.duration_matrix[j][k] == expected
             else:
                 assert out.duration_matrix[j][k] == inst.duration_matrix[j][k]
     out.validate()
@@ -187,3 +190,33 @@ def test_run_matrix_includes_split_condition() -> None:
     split_rows = [r for r in records if "split" in r.condition]
     # round(6 * 0.5) = 3 machines split -> 6 + 3 = 9 machines
     assert split_rows and split_rows[0].num_machines == 9
+
+
+def test_orb07_zero_duration_all_sgs_configs() -> None:
+    """P0 regression: G&T must not crash on zero-duration ops (orb07 quirk)."""
+    from jssp_workbench.instance_io import load_native
+
+    inst = load_native("orb07")
+    optimum = inst.metadata["optimum"]
+    for rule in ("spt", "mwkr"):
+        for sgs in ("giffler-thompson", "non-delay"):
+            r = solve_with_rule(inst, rule, sgs)
+            assert validate_schedule(inst, r.schedule) == []
+            assert r.makespan >= optimum
+
+
+def test_median_delta_is_true_median() -> None:
+    test = one_sample_wilcoxon([0.1, 0.2, 0.3, 0.4])
+    assert test["median_delta"] == 0.25  # average of middle pair, not upper element
+    test2 = one_sample_wilcoxon([0.0, 0.0, 0.1, 0.3])
+    assert test2["median_delta"] == 0.05  # zeros stay in the median
+    assert test2["n"] == 2  # ...but are excluded from the Wilcoxon sample size
+
+
+def test_holm_adjust_monotone_and_bounded() -> None:
+    adjusted = holm_adjust([0.01, 0.04, 0.03])
+    assert all(a >= p for a, p in zip(adjusted, [0.01, 0.04, 0.03], strict=True))
+    assert all(0 <= a <= 1 for a in adjusted)
+    assert adjusted[0] == pytest.approx(0.03)
+    assert adjusted[1] == pytest.approx(0.06)
+    assert adjusted[2] == pytest.approx(0.06)

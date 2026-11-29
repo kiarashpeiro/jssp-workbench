@@ -25,30 +25,32 @@ Instances: ft06, la01, la02, la03, la04, la05  ·  Conditions: 7  ·  Records: 1
 | spt@giffler-thompson | breakdown-0.05 | breakdown | 6 | 925 | 0.1326 |
 | spt@giffler-thompson | breakdown-0.07 | breakdown | 6 | 950 | 0.1612 |
 | spt@giffler-thompson | split-0.5 | machine-split | 6 | 729.8 | -0.09564 |
-| spt@giffler-thompson | util-all-1.1 | utilization | 6 | 887.3 | 0.1013 |
+| spt@giffler-thompson | util-all-1.1 | utilization | 6 | 888.2 | 0.1022 |
 | spt@giffler-thompson | util-m0-1.2 | utilization | 6 | 818.7 | 0.02063 |
 
 ## One-sample Wilcoxon signed-rank on paired deltas (H0: median delta = 0)
 
-| solver | condition | n | statistic | p_value | effect_size | median_delta |
-| --- | --- | --- | --- | --- | --- | --- |
-| cp-sat(w=1,seed=1) | util-all-1.1 | 6 | 0 | 0.03125 | 1 | 0.1029 |
-| cp-sat(w=1,seed=1) | util-m0-1.2 | 6 | 0 | 0.03125 | 1 | 0.0976 |
-| cp-sat(w=1,seed=1) | split-0.5 | 4 | 0 | 0.125 | -1 | -0.02712 |
-| cp-sat(w=1,seed=1) | breakdown-0.03 | 6 | 0 | 0.03125 | 1 | 0.1091 |
-| cp-sat(w=1,seed=1) | breakdown-0.05 | 6 | 0 | 0.03125 | 1 | 0.2382 |
-| cp-sat(w=1,seed=1) | breakdown-0.07 | 6 | 0 | 0.03125 | 1 | 0.2998 |
-| mwkr@giffler-thompson | util-all-1.1 | 6 | 0 | 0.03125 | 1 | 0.101 |
-| mwkr@giffler-thompson | util-m0-1.2 | 6 | 2 | 0.09375 | 0.8095 | 0.02326 |
-| mwkr@giffler-thompson | split-0.5 | 5 | 0 | 0.0625 | -1 | -0.02203 |
-| mwkr@giffler-thompson | breakdown-0.03 | 6 | 0 | 0.03125 | 1 | 0.12 |
-| mwkr@giffler-thompson | breakdown-0.05 | 6 | 0 | 0.03125 | 1 | 0.1663 |
-| mwkr@giffler-thompson | breakdown-0.07 | 6 | 0 | 0.03125 | 1 | 0.2595 |
-| spt@giffler-thompson | util-all-1.1 | 6 | 0 | 0.03125 | 1 | 0.1005 |
-| spt@giffler-thompson | util-m0-1.2 | 5 | 6 | 0.8125 | 0.2 | 0.01137 |
-| spt@giffler-thompson | split-0.5 | 6 | 3 | 0.1562 | -0.7143 | -0.1361 |
-| spt@giffler-thompson | breakdown-0.03 | 5 | 3 | 0.3125 | 0.6 | 0.04651 |
-| spt@giffler-thompson | breakdown-0.05 | 6 | 0 | 0.03125 | 1 | 0.1441 |
-| spt@giffler-thompson | breakdown-0.07 | 5 | 0 | 0.0625 | 1 | 0.1488 |
+Paired n = 6 per row; p-values are Holm-Bonferroni corrected across the 18 tests in this family. With n this small, treat all p-values as exploratory and read effect sizes alongside them.
+
+| solver | condition | n | statistic | p_value | effect_size | median_delta | p_holm |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| cp-sat(w=1,seed=1) | util-all-1.1 | 6 | 0 | 0.03125 | 1 | 0.1026 | 0.5625 |
+| cp-sat(w=1,seed=1) | util-m0-1.2 | 6 | 0 | 0.03125 | 1 | 0.09613 | 0.5625 |
+| cp-sat(w=1,seed=1) | split-0.5 | 4 | 0 | 0.125 | -1 | -0.03174 | 0.5625 |
+| cp-sat(w=1,seed=1) | breakdown-0.03 | 6 | 0 | 0.03125 | 1 | 0.09755 | 0.5625 |
+| cp-sat(w=1,seed=1) | breakdown-0.05 | 6 | 0 | 0.03125 | 1 | 0.2309 | 0.5625 |
+| cp-sat(w=1,seed=1) | breakdown-0.07 | 6 | 0 | 0.03125 | 1 | 0.273 | 0.5625 |
+| mwkr@giffler-thompson | util-all-1.1 | 6 | 0 | 0.03125 | 1 | 0.1008 | 0.5625 |
+| mwkr@giffler-thompson | util-m0-1.2 | 6 | 2 | 0.09375 | 0.8095 | 0.02025 | 0.5625 |
+| mwkr@giffler-thompson | split-0.5 | 5 | 0 | 0.0625 | -1 | -0.02826 | 0.5625 |
+| mwkr@giffler-thompson | breakdown-0.03 | 6 | 0 | 0.03125 | 1 | 0.1123 | 0.5625 |
+| mwkr@giffler-thompson | breakdown-0.05 | 6 | 0 | 0.03125 | 1 | 0.1521 | 0.5625 |
+| mwkr@giffler-thompson | breakdown-0.07 | 6 | 0 | 0.03125 | 1 | 0.2473 | 0.5625 |
+| spt@giffler-thompson | util-all-1.1 | 6 | 0 | 0.03125 | 1 | 0.1018 | 0.5625 |
+| spt@giffler-thompson | util-m0-1.2 | 5 | 6 | 0.8125 | 0.2 | 0.005687 | 0.8125 |
+| spt@giffler-thompson | split-0.5 | 6 | 3 | 0.1562 | -0.7143 | -0.1458 | 0.5625 |
+| spt@giffler-thompson | breakdown-0.03 | 5 | 3 | 0.3125 | 0.6 | 0.03513 | 0.625 |
+| spt@giffler-thompson | breakdown-0.05 | 6 | 0 | 0.03125 | 1 | 0.1172 | 0.5625 |
+| spt@giffler-thompson | breakdown-0.07 | 5 | 0 | 0.0625 | 1 | 0.1218 | 0.5625 |
 
 Effect size is the matched-pairs rank-biserial correlation (positive = degradation).

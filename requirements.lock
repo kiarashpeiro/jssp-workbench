@@ -22,7 +22,6 @@ imageio-ffmpeg==0.8.2
 immutabledict==4.3.1
 iniconfig==2.3.1
 job-shop-lib==1.7.2
--e git+https://github.com/kiarashpeiro/jssp-workbench.git@cea7f9ad9b5a024879104b34700671adefcd0f6a#egg=jssp_workbench
 kiwisolver==1.5.1
 matplotlib==3.11.2
 narwhals==2.29.0
