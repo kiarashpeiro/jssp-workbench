@@ -84,6 +84,12 @@ def index() -> FileResponse:
     return FileResponse(STATIC_DIR / "index.html")
 
 
+@app.get("/healthz")
+def healthz() -> dict[str, str]:
+    """Smoke-test endpoint (used by the CI Docker job)."""
+    return {"status": "ok", "app": "jssp-workbench"}
+
+
 @app.get("/api/instances")
 def instances() -> dict[str, Any]:
     return {"instances": BUNDLED_INSTANCE_NAMES}

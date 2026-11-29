@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install pinned project
+        run: python -m pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests scripts
+      - name: Tests (incl. CP-SAT optimality proofs)
+        run: pytest
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build pinned image
+        run: docker build -t jssp-workbench:ci .
+      - name: Verify image runtime
+        run: |
+          docker run --rm --entrypoint python jssp-workbench:ci -c \
+            "import jssp_workbench, job_shop_lib, ortools; from job_shop_lib.benchmarking import load_benchmark_instance; inst = load_benchmark_instance('ft06'); print('image OK:', jssp_workbench.__version__, 'ft06 jobs =', inst.num_jobs)"
+      - name: Smoke-test the web server inside the image
+        run: |
+          docker run -d --rm -p 8000:8000 --name jssp-ci jssp-workbench:ci
+          sleep 5
+          curl -fsS http://127.0.0.1:8000/healthz
+          docker stop jssp-ci
