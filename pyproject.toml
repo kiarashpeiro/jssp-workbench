@@ -29,6 +29,10 @@ classifiers = [
 ]
 dependencies = [
   "job-shop-lib==1.7.2",
+  # NOTE: pinned to the range job-shop-lib 1.7.2 declares (ortools>=9.9,<9.13).
+  # 9.15.6755 (2026-01-14) was considered and rejected: it would break the
+  # declared dependency envelope. The exact ortools version is recorded in
+  # every leaderboard row, so runs stay comparable and reproducible.
   "ortools==9.12.4544",
   "fastapi==0.165.0",
   "uvicorn[standard]==0.55.0",

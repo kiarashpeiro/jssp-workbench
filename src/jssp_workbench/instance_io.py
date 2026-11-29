@@ -1,0 +1,284 @@
+"""Instance loading, parsing, and provenance verification for JSSP benchmarks.
+
+The workbench treats benchmark data as scientific input and verifies it through
+three independent legs before use:
+
+1. **OR-Library** (J.E. Beasley, Brunel University): ``jobshop1.txt`` carries 82
+   instances (abz5-9, ft06/10/20, la01-40, orb01-10, swv01-20, yn1-4);
+   ``jobshop2.txt`` ships a generator + seeds for the 80 Taillard instances.
+2. **jobshop.jjvh.nl** — independent mirror with best-known makespans.
+3. **Native benchmarks of ``job_shop_lib`` 1.7.2** (MIT): 162 bundled instances
+   carrying ``optimum`` / ``lower_bound`` / ``upper_bound`` / ``reference`` metadata.
+
+Verification is *semantic*: instances are compared via their machine and duration
+matrices (never via raw file bytes, since sources differ in formatting).
+
+Format notes (verified empirically against the live files):
+
+- OR-Library ``jobshop1.txt``: blocks start with ``instance <name>``; after the
+  description, the header line is ``<num_jobs> <num_machines>`` — **jobs first**
+  (e.g., la01 = 10 jobs x 5 machines). Operation ``(machine_id duration)`` pairs
+  follow for every operation of every job and **may wrap across lines**, so
+  parsing is token-stream based, not line based.
+- Taillard 1993 raw format: first line ``<num_jobs> <num_machines> <time_unit>
+  <upper_bound> <lower_bound>`` — jobs first; then ``(machine_id duration)``
+  pairs for every operation of every job.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import urllib.request
+from dataclasses import dataclass, field
+from pathlib import Path
+
+ORLIB_JOBSHOP1_URL = "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop1.txt"
+ORLIB_JOBSHOP2_URL = "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/jobshop2.txt"
+JJVH_BASE_URL = "http://jobshop.jjvh.nl/index.php"
+
+ORLIB_FAMILIES: dict[str, int] = {
+    "ft": 3,
+    "abz": 5,
+    "la": 40,
+    "orb": 10,
+    "swv": 20,
+    "yn": 4,
+}  # jobshop1.txt instance families and expected counts (82 total)
+
+
+@dataclass
+class InstanceData:
+    """A parsed JSSP instance, format-independent.
+
+    ``machines_matrix[j][k]`` is the machine id of job ``j``'s k-th operation and
+    ``duration_matrix[j][k]`` its processing duration.
+    """
+
+    name: str
+    machines_matrix: list[list[int]]
+    duration_matrix: list[list[int]]
+    metadata: dict = field(default_factory=dict)
+
+    @property
+    def num_jobs(self) -> int:
+        return len(self.duration_matrix)
+
+    @property
+    def num_machines(self) -> int:
+        return len(self.machines_matrix[0])
+
+    def matrix_hash(self) -> str:
+        """Stable content hash of the machine+duration matrices (source-agnostic)."""
+        payload = json.dumps(
+            [self.machines_matrix, self.duration_matrix], separators=(",", ":")
+        )
+        return hashlib.sha256(payload.encode()).hexdigest()
+
+    def validate(self) -> None:
+        """Raise ValueError if the matrices are structurally impossible."""
+        if not self.duration_matrix or not self.machines_matrix:
+            raise ValueError(f"instance {self.name!r}: empty matrices")
+        if len(self.machines_matrix) != self.num_jobs:
+            raise ValueError(
+                f"instance {self.name!r}: {len(self.machines_matrix)} machine rows "
+                f"but {self.num_jobs} duration rows"
+            )
+        num_machines = self.num_machines
+        for j, (machs, durs) in enumerate(
+            zip(self.machines_matrix, self.duration_matrix, strict=True)
+        ):
+            if len(machs) != num_machines or len(durs) != num_machines:
+                raise ValueError(
+                    f"instance {self.name!r}: job {j} has {len(machs)} machines / "
+                    f"{len(durs)} durations, expected {num_machines}"
+                )
+            if len(set(machs)) != num_machines:
+                raise ValueError(
+                    f"instance {self.name!r}: job {j} visits a machine twice"
+                )
+            for mid in machs:
+                if not 0 <= mid < num_machines:
+                    raise ValueError(
+                        f"instance {self.name!r}: job {j} references machine {mid} "
+                        f"outside [0, {num_machines})"
+                    )
+            # NOTE: zero durations are legal in the classical data (orb07 in
+            # OR-Library jobshop1.txt ships a 0-duration operation); only
+            # negative durations are structurally invalid.
+            if any(d < 0 for d in durs):
+                raise ValueError(
+                    f"instance {self.name!r}: job {j} has negative duration"
+                )
+
+
+def _numeric_line(line: str) -> list[int] | None:
+    """Return ints if the line consists purely of integers, else None."""
+    stripped = line.strip()
+    if not stripped:
+        return None
+    try:
+        return [int(tok) for tok in stripped.split()]
+    except ValueError:
+        return None
+
+
+def _matrices_from_pairs(
+    pairs: list[int], num_jobs: int, num_machines: int
+) -> tuple[list[list[int]], list[list[int]]]:
+    """Build (machines, durations) matrices from a flat token stream of pairs."""
+    machines: list[list[int]] = []
+    durations: list[list[int]] = []
+    for j in range(num_jobs):
+        start = j * num_machines
+        op_pairs = pairs[2 * start : 2 * (start + num_machines)]
+        machines.append(op_pairs[0::2])
+        durations.append(op_pairs[1::2])
+    return machines, durations
+
+
+def parse_jobshop1(text: str) -> dict[str, InstanceData]:
+    """Parse OR-Library ``jobshop1.txt`` content into ``{name: InstanceData}``.
+
+    Header line is ``<num_jobs> <num_machines>`` (jobs first). Operation tokens
+    may wrap across lines, so parsing is token-stream based.
+    """
+    instances: dict[str, InstanceData] = {}
+    name: str | None = None
+    num_jobs = num_machines = 0
+    tokens: list[int] = []
+
+    def flush() -> None:
+        nonlocal name, num_jobs, num_machines, tokens
+        if name is None:
+            return
+        expected = num_jobs * num_machines * 2
+        if len(tokens) != expected:
+            raise ValueError(
+                f"instance {name!r}: got {len(tokens)} operation ints, expected {expected}"
+            )
+        machines, durations = _matrices_from_pairs(tokens, num_jobs, num_machines)
+        inst = InstanceData(name=name, machines_matrix=machines, duration_matrix=durations)
+        inst.validate()
+        instances[name] = inst
+        name, tokens = None, []
+        num_jobs = num_machines = 0
+
+    for raw in text.splitlines():
+        stripped = raw.strip()
+        if stripped.lower().startswith("instance"):
+            flush()
+            name = stripped.split()[-1]
+            continue
+        if name is None:
+            continue
+        nums = _numeric_line(raw)
+        if nums is None:
+            continue
+        if num_jobs == 0:
+            if len(nums) != 2:
+                raise ValueError(
+                    f"instance {name!r}: header line must be 'jobs machines'"
+                )
+            num_jobs, num_machines = nums
+        else:
+            tokens.extend(nums)
+            if len(tokens) >= num_jobs * num_machines * 2:
+                flush()
+    flush()
+    return instances
+
+
+def parse_taillard(text: str, name: str = "") -> InstanceData:
+    """Parse a Taillard 1993 raw instance (header: jobs machines time_unit ub lb)."""
+    lines = [ln for ln in text.splitlines() if not ln.lstrip().startswith("#")]
+    header_idx: int | None = None
+    for i, raw in enumerate(lines):
+        nums = _numeric_line(raw)
+        if nums is not None:
+            if len(nums) != 5:
+                raise ValueError(
+                    "Taillard header must have 5 ints: jobs machines time_unit ub lb"
+                )
+            header_idx = i
+            break
+    if header_idx is None:
+        raise ValueError("no Taillard header line found")
+    jobs, machines, _unit, ub, lb = _numeric_line(lines[header_idx]) or []
+    if jobs <= 0 or machines <= 0:
+        raise ValueError(f"Taillard header has non-positive sizes: {jobs}x{machines}")
+    tokens: list[int] = []
+    for raw in lines[header_idx + 1 :]:
+        nums = _numeric_line(raw)
+        if nums is None:
+            continue
+        tokens.extend(nums)
+        if len(tokens) >= jobs * machines * 2:
+            break
+    if len(tokens) != jobs * machines * 2:
+        raise ValueError(
+            f"Taillard instance: got {len(tokens)} operation ints, "
+            f"expected {jobs * machines * 2}"
+        )
+    machines_m, durations = _matrices_from_pairs(tokens, jobs, machines)
+    inst = InstanceData(
+        name=name,
+        machines_matrix=machines_m,
+        duration_matrix=durations,
+        metadata={"upper_bound": ub, "lower_bound": lb, "source_format": "taillard"},
+    )
+    inst.validate()
+    return inst
+
+
+def taillard_to_text(instance: InstanceData) -> str:
+    """Serialize to Taillard 1993 raw format (round-trips with :func:`parse_taillard`)."""
+    n, m = instance.num_jobs, instance.num_machines
+    ub = instance.metadata.get("upper_bound", 0)
+    lb = instance.metadata.get("lower_bound", 0)
+    lines = [f"{n} {m} 1 {ub} {lb}"]
+    for machs, durs in zip(instance.machines_matrix, instance.duration_matrix, strict=True):
+        lines.append("  ".join(f"{mid} {d}" for mid, d in zip(machs, durs, strict=True)))
+    return "\n".join(lines) + "\n"
+
+
+def load_native(name: str) -> InstanceData:
+    """Load a bundled benchmark instance via ``job_shop_lib`` (verification leg 3)."""
+    from job_shop_lib.benchmarking import load_benchmark_instance
+
+    jsi = load_benchmark_instance(name)
+    return InstanceData(
+        name=name,
+        machines_matrix=jsi.machines_matrix,
+        duration_matrix=jsi.duration_matrix,
+        metadata=dict(jsi.metadata),
+    )
+
+
+def fetch_url(url: str, cache_path: Path, timeout: int = 60) -> Path:
+    """Download ``url`` into ``cache_path`` (skips re-download when present)."""
+    if cache_path.exists():
+        return cache_path
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    req = urllib.request.Request(url, headers={"User-Agent": "jssp-workbench/0.1"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        if resp.status != 200:
+            raise RuntimeError(f"HTTP {resp.status} for {url}")
+        data = resp.read()
+    cache_path.write_bytes(data)
+    return cache_path
+
+
+def load_jobshop1(cache_dir: Path, url: str = ORLIB_JOBSHOP1_URL) -> dict[str, InstanceData]:
+    """Fetch (or reuse cached) ``jobshop1.txt`` and parse all instances."""
+    path = fetch_url(url, cache_dir / "jobshop1.txt")
+    return parse_jobshop1(path.read_text(encoding="utf-8"))
+
+
+def file_sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def compare_matrices(a: InstanceData, b: InstanceData) -> bool:
+    """Semantic equality of two parsed instances (order-preserving matrix equality)."""
+    return a.matrix_hash() == b.matrix_hash()
