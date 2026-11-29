@@ -11,6 +11,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from jssp_workbench.instance_io import InstanceData
+from jssp_workbench.perturbations import Unavailability
 
 
 @dataclass(frozen=True)
@@ -24,10 +25,19 @@ class ScheduledOp:
     end: int
 
 
-def validate_schedule(instance: InstanceData, ops: list[ScheduledOp]) -> list[str]:
-    """Return a list of feasibility violations (empty list = feasible)."""
+def validate_schedule(
+    instance: InstanceData,
+    ops: list[ScheduledOp],
+    unavailability: Unavailability | None = None,
+) -> list[str]:
+    """Return a list of feasibility violations (empty list = feasible).
+
+    When ``unavailability`` windows are given, operations must additionally fit
+    entirely inside the available time of their machine.
+    """
     errors: list[str] = []
-    n_ops = instance.num_jobs * instance.num_machines
+    # Generalized instances (machine-split) have fewer ops per job than machines.
+    n_ops = sum(len(row) for row in instance.machines_matrix)
     if len(ops) != n_ops:
         errors.append(f"expected {n_ops} scheduled operations, got {len(ops)}")
 
@@ -40,7 +50,7 @@ def validate_schedule(instance: InstanceData, ops: list[ScheduledOp]) -> list[st
 
     # Every operation accounted for, with correct machine and duration.
     for j in range(instance.num_jobs):
-        for k in range(instance.num_machines):
+        for k in range(len(instance.machines_matrix[j])):
             op = seen.get((j, k))
             if op is None:
                 errors.append(f"operation ({j},{k}) not scheduled")
@@ -60,7 +70,7 @@ def validate_schedule(instance: InstanceData, ops: list[ScheduledOp]) -> list[st
 
     # Intra-job precedence.
     for j in range(instance.num_jobs):
-        for k in range(instance.num_machines - 1):
+        for k in range(len(instance.machines_matrix[j]) - 1):
             a, b = seen.get((j, k)), seen.get((j, k + 1))
             if a is None or b is None:
                 continue
@@ -84,12 +94,26 @@ def validate_schedule(instance: InstanceData, ops: list[ScheduledOp]) -> list[st
                     f"[{b.start},{b.end})"
                 )
 
+    # Unavailability windows: operations must fit between downtimes.
+    if unavailability:
+        for op in ops:
+            for s, e in unavailability.get(op.machine_id, []):
+                if op.end > s and op.start < e:
+                    errors.append(
+                        f"machine {op.machine_id}: op ({op.job_id},{op.position}) "
+                        f"[{op.start},{op.end}) overlaps downtime [{s},{e})"
+                    )
+
     return errors
 
 
-def assert_valid(instance: InstanceData, ops: list[ScheduledOp]) -> None:
+def assert_valid(
+    instance: InstanceData,
+    ops: list[ScheduledOp],
+    unavailability: Unavailability | None = None,
+) -> None:
     """Raise ``ValueError`` listing every violation if the schedule is infeasible."""
-    errors = validate_schedule(instance, ops)
+    errors = validate_schedule(instance, ops, unavailability=unavailability)
     if errors:
         detail = "\n".join(f"  - {e}" for e in errors[:20])
         more = "" if len(errors) <= 20 else f"\n  ... and {len(errors) - 20} more"

@@ -13,8 +13,9 @@ venv/
 .coverage
 htmlcov/
 
-# Experiment artifacts (leaderboard runs are reproducible, not committed raw)
-results/
+# Experiment artifacts: schedule dumps and media are regenerable; summary
+# records (results/*.json, results/*.md) are committed as reproducible artifacts.
+results/cache/
 runs/
 data/cache/
 *.gif

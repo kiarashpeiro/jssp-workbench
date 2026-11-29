@@ -53,12 +53,17 @@ class InstanceData:
 
     ``machines_matrix[j][k]`` is the machine id of job ``j``'s k-th operation and
     ``duration_matrix[j][k]`` its processing duration.
+
+    ``n_machines`` is the total machine count, decoupled from operations-per-job
+    (they coincide in classical instances; the machine-split perturbation adds
+    machines without adding operations).
     """
 
     name: str
     machines_matrix: list[list[int]]
     duration_matrix: list[list[int]]
     metadata: dict = field(default_factory=dict)
+    n_machines: int | None = None
 
     @property
     def num_jobs(self) -> int:
@@ -66,7 +71,17 @@ class InstanceData:
 
     @property
     def num_machines(self) -> int:
+        if self.n_machines is not None:
+            return self.n_machines
         return len(self.machines_matrix[0])
+
+    @property
+    def is_classical(self) -> bool:
+        """True when every job visits every machine exactly once (classical JSSP)."""
+        return all(
+            len(set(row)) == self.num_machines and len(row) == self.num_machines
+            for row in self.machines_matrix
+        )
 
     def matrix_hash(self) -> str:
         """Stable content hash of the machine+duration matrices (source-agnostic)."""
@@ -84,18 +99,19 @@ class InstanceData:
                 f"instance {self.name!r}: {len(self.machines_matrix)} machine rows "
                 f"but {self.num_jobs} duration rows"
             )
+        row_len = len(self.machines_matrix[0])
         num_machines = self.num_machines
         for j, (machs, durs) in enumerate(
             zip(self.machines_matrix, self.duration_matrix, strict=True)
         ):
-            if len(machs) != num_machines or len(durs) != num_machines:
+            if len(machs) != row_len or len(durs) != row_len:
                 raise ValueError(
                     f"instance {self.name!r}: job {j} has {len(machs)} machines / "
-                    f"{len(durs)} durations, expected {num_machines}"
+                    f"{len(durs)} durations, expected {row_len} (rows must be rectangular)"
                 )
-            if len(set(machs)) != num_machines:
+            if len(set(machs)) != len(machs):
                 raise ValueError(
-                    f"instance {self.name!r}: job {j} visits a machine twice"
+                    f"instance {self.name!r}: job {j} visits a machine more than once"
                 )
             for mid in machs:
                 if not 0 <= mid < num_machines:

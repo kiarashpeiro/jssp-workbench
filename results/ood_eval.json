@@ -1,0 +1,3299 @@
+{
+  "description": "JSSP Workbench OOD evaluation \u2014 first empirical artifact",
+  "instances": [
+    "ft06",
+    "la01",
+    "la02",
+    "la03",
+    "la04",
+    "la05"
+  ],
+  "conditions": [
+    "baseline",
+    "util-all-1.1",
+    "util-m0-1.2",
+    "split-0.5",
+    "breakdown-0.03",
+    "breakdown-0.05",
+    "breakdown-0.07"
+  ],
+  "n_records": 126,
+  "records": [
+    {
+      "base_instance": "ft06",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "spt@giffler-thompson",
+      "makespan": 94,
+      "status": "VALID",
+      "wall_time_s": 0.0009078000002773479,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 58,
+      "status": "VALID",
+      "wall_time_s": 0.0008375000033993274,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 55,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.044004600000334904,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 94,
+        "model_lb": 47,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 104,
+      "status": "VALID",
+      "wall_time_s": 0.0007970000006025657,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "9e912dff0b24d5d3c5998b202212b0d6f9c1e381937b599cc5de37d8d53a113c",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 66,
+      "status": "VALID",
+      "wall_time_s": 0.0011061999975936487,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "9e912dff0b24d5d3c5998b202212b0d6f9c1e381937b599cc5de37d8d53a113c",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 62,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.01464329998998437,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "9e912dff0b24d5d3c5998b202212b0d6f9c1e381937b599cc5de37d8d53a113c",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 104,
+        "model_lb": 52,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 93,
+      "status": "VALID",
+      "wall_time_s": 0.0007749999931547791,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "7ba2178d59100b6e3361dd962049a1bd1d227746771095e6bc2a29e36840e41f",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 59,
+      "status": "VALID",
+      "wall_time_s": 0.0009270000009564683,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "7ba2178d59100b6e3361dd962049a1bd1d227746771095e6bc2a29e36840e41f",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 58,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.009192400000756606,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "7ba2178d59100b6e3361dd962049a1bd1d227746771095e6bc2a29e36840e41f",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 93,
+        "model_lb": 49,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "spt@giffler-thompson",
+      "makespan": 79,
+      "status": "VALID",
+      "wall_time_s": 0.0012795999937225133,
+      "num_jobs": 6,
+      "num_machines": 9,
+      "matrix_hash": "71e070984f3e19b250b8bbc183a8c5caf9ee9f586496f0638c8e88bf4040965b",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 56,
+      "status": "VALID",
+      "wall_time_s": 0.0018751999887172133,
+      "num_jobs": 6,
+      "num_machines": 9,
+      "matrix_hash": "71e070984f3e19b250b8bbc183a8c5caf9ee9f586496f0638c8e88bf4040965b",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 53,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.008158700002240948,
+      "num_jobs": 6,
+      "num_machines": 9,
+      "matrix_hash": "71e070984f3e19b250b8bbc183a8c5caf9ee9f586496f0638c8e88bf4040965b",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 79,
+        "model_lb": 47,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 94,
+      "status": "VALID",
+      "wall_time_s": 0.0008968000038294122,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 61,
+      "status": "VALID",
+      "wall_time_s": 0.0009871000074781477,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 61,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.008514399989508092,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 94,
+        "model_lb": 47,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 95,
+      "status": "VALID",
+      "wall_time_s": 0.000810900004580617,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 66,
+      "status": "VALID",
+      "wall_time_s": 0.0013106999977026135,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 60,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.007984799987752922,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 95,
+        "model_lb": 47,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 94,
+      "status": "VALID",
+      "wall_time_s": 0.0013515999889932573,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 84,
+      "status": "VALID",
+      "wall_time_s": 0.001369899997371249,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "ft06",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 64,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.014246799997636117,
+      "num_jobs": 6,
+      "num_machines": 6,
+      "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 94,
+        "model_lb": 47,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1075,
+      "status": "VALID",
+      "wall_time_s": 0.0015893999952822924,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 735,
+      "status": "VALID",
+      "wall_time_s": 0.0018151999975088984,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 666,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.08862670000235084,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1075,
+        "model_lb": 666,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1182,
+      "status": "VALID",
+      "wall_time_s": 0.005603700003121048,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4b847c47efd2532f0c789d995370855db129020e756c0e19cb6228432337060b",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 809,
+      "status": "VALID",
+      "wall_time_s": 0.005595700000412762,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4b847c47efd2532f0c789d995370855db129020e756c0e19cb6228432337060b",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 735,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.10249340000154916,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4b847c47efd2532f0c789d995370855db129020e756c0e19cb6228432337060b",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1182,
+        "model_lb": 735,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 916,
+      "status": "VALID",
+      "wall_time_s": 0.0020622000010916963,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "c5d9317a9aeb347f065188ec2d61e7246f4cdd74dd48d8aed6ba01fd58d6590a",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 737,
+      "status": "VALID",
+      "wall_time_s": 0.001821899990318343,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "c5d9317a9aeb347f065188ec2d61e7246f4cdd74dd48d8aed6ba01fd58d6590a",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 731,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.07651179999811575,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "c5d9317a9aeb347f065188ec2d61e7246f4cdd74dd48d8aed6ba01fd58d6590a",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 916,
+        "model_lb": 731,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "spt@giffler-thompson",
+      "makespan": 880,
+      "status": "VALID",
+      "wall_time_s": 0.0013878000027034432,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "30a3dcede3ce9ba7d84fd45fbadff1894d6452d55a73ac502c03db31be3c5d57",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 735,
+      "status": "VALID",
+      "wall_time_s": 0.0018011999927693978,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "30a3dcede3ce9ba7d84fd45fbadff1894d6452d55a73ac502c03db31be3c5d57",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 666,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.1003095000050962,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "30a3dcede3ce9ba7d84fd45fbadff1894d6452d55a73ac502c03db31be3c5d57",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 880,
+        "model_lb": 666,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1125,
+      "status": "VALID",
+      "wall_time_s": 0.0036609999951906502,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 924,
+      "status": "VALID",
+      "wall_time_s": 0.002180800001951866,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 719,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.4679448999959277,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1125,
+        "model_lb": 666,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1172,
+      "status": "VALID",
+      "wall_time_s": 0.0027015999949071556,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 905,
+      "status": "VALID",
+      "wall_time_s": 0.0022917000023880973,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 815,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.15940330000012182,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1172,
+        "model_lb": 666,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1177,
+      "status": "VALID",
+      "wall_time_s": 0.0021376000076998025,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 980,
+      "status": "VALID",
+      "wall_time_s": 0.0024067999911494553,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la01",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 871,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.340631700004451,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1177,
+        "model_lb": 666,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1055,
+      "status": "VALID",
+      "wall_time_s": 0.0018041000002995133,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 860,
+      "status": "VALID",
+      "wall_time_s": 0.0018598000024212524,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 655,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.4432630999945104,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1055,
+        "model_lb": 635,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1161,
+      "status": "VALID",
+      "wall_time_s": 0.0032245000038528815,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "8e089d164d94fce6829a9cb2d0eb961fcc4cce445595fe09103dfab2cb43ccad",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 939,
+      "status": "VALID",
+      "wall_time_s": 0.0020345999946584925,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "8e089d164d94fce6829a9cb2d0eb961fcc4cce445595fe09103dfab2cb43ccad",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 722,
+      "status": "OPTIMAL",
+      "wall_time_s": 1.1573150000040187,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "8e089d164d94fce6829a9cb2d0eb961fcc4cce445595fe09103dfab2cb43ccad",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1161,
+        "model_lb": 700,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1067,
+      "status": "VALID",
+      "wall_time_s": 0.0015481000009458512,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "46c18fbe636bc07da58e1df607bae130678c26d118981fc40de47598ca54d73c",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 880,
+      "status": "VALID",
+      "wall_time_s": 0.0018460000137565657,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "46c18fbe636bc07da58e1df607bae130678c26d118981fc40de47598ca54d73c",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 717,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.1862008999887621,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "46c18fbe636bc07da58e1df607bae130678c26d118981fc40de47598ca54d73c",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1067,
+        "model_lb": 717,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "spt@giffler-thompson",
+      "makespan": 891,
+      "status": "VALID",
+      "wall_time_s": 0.001676300002145581,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "ce78bf509b1da1cb3773b49613c596db765c1b8851f6a23d5d6a33e234415759",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 806,
+      "status": "VALID",
+      "wall_time_s": 0.0018596000008983538,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "ce78bf509b1da1cb3773b49613c596db765c1b8851f6a23d5d6a33e234415759",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 655,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.037962300004437566,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "ce78bf509b1da1cb3773b49613c596db765c1b8851f6a23d5d6a33e234415759",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 891,
+        "model_lb": 635,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1276,
+      "status": "VALID",
+      "wall_time_s": 0.0032690999942133203,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 932,
+      "status": "VALID",
+      "wall_time_s": 0.0046285999997053295,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 761,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.3195761999959359,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1276,
+        "model_lb": 635,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1207,
+      "status": "VALID",
+      "wall_time_s": 0.0020096000080229715,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 1003,
+      "status": "VALID",
+      "wall_time_s": 0.0036552999954437837,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 811,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.1614362000109395,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1207,
+        "model_lb": 635,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1212,
+      "status": "VALID",
+      "wall_time_s": 0.004906800008029677,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 987,
+      "status": "VALID",
+      "wall_time_s": 0.0035306999925523996,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la02",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 804,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.4167328999901656,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1212,
+        "model_lb": 635,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "spt@giffler-thompson",
+      "makespan": 795,
+      "status": "VALID",
+      "wall_time_s": 0.0016968999989330769,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 713,
+      "status": "VALID",
+      "wall_time_s": 0.002289800002472475,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 597,
+      "status": "OPTIMAL",
+      "wall_time_s": 1.0849710999900708,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 795,
+        "model_lb": 588,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 874,
+      "status": "VALID",
+      "wall_time_s": 0.0014341000060085207,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0863b37e77549e5935fb45a67bccea4cf012e642a7fe168c33656f19ea6f1215",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 785,
+      "status": "VALID",
+      "wall_time_s": 0.0015631999995093793,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0863b37e77549e5935fb45a67bccea4cf012e642a7fe168c33656f19ea6f1215",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 656,
+      "status": "OPTIMAL",
+      "wall_time_s": 1.0486939999973401,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "0863b37e77549e5935fb45a67bccea4cf012e642a7fe168c33656f19ea6f1215",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 874,
+        "model_lb": 646,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 899,
+      "status": "VALID",
+      "wall_time_s": 0.003711700002895668,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "e69c9c918d00835be1b1c3137c06fdeb8c83ac0361da76eaedf7e9632264b5d1",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 781,
+      "status": "VALID",
+      "wall_time_s": 0.002388499997323379,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "e69c9c918d00835be1b1c3137c06fdeb8c83ac0361da76eaedf7e9632264b5d1",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 683,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.13085790000332054,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "e69c9c918d00835be1b1c3137c06fdeb8c83ac0361da76eaedf7e9632264b5d1",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 899,
+        "model_lb": 617,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "spt@giffler-thompson",
+      "makespan": 819,
+      "status": "VALID",
+      "wall_time_s": 0.003391499994904734,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "c2dca07c98c02ecf1fa394b66e0bdfc40a95776fc729bbd7c3ccc37a2ddd1a99",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 702,
+      "status": "VALID",
+      "wall_time_s": 0.0020886999991489574,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "c2dca07c98c02ecf1fa394b66e0bdfc40a95776fc729bbd7c3ccc37a2ddd1a99",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 525,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.43076750000182074,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "c2dca07c98c02ecf1fa394b66e0bdfc40a95776fc729bbd7c3ccc37a2ddd1a99",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 819,
+        "model_lb": 476,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1003,
+      "status": "VALID",
+      "wall_time_s": 0.003037699993001297,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 855,
+      "status": "VALID",
+      "wall_time_s": 0.0025058000028366223,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 720,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.13584989999071695,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1003,
+        "model_lb": 588,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 922,
+      "status": "VALID",
+      "wall_time_s": 0.0019044000073336065,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 785,
+      "status": "VALID",
+      "wall_time_s": 0.002207300000009127,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 772,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.2278760999906808,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 922,
+        "model_lb": 588,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1068,
+      "status": "VALID",
+      "wall_time_s": 0.0017702000041026622,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 898,
+      "status": "VALID",
+      "wall_time_s": 0.003076399996643886,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la03",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 776,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.7921483000100125,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1068,
+        "model_lb": 588,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "spt@giffler-thompson",
+      "makespan": 842,
+      "status": "VALID",
+      "wall_time_s": 0.0016168000001925975,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 817,
+      "status": "VALID",
+      "wall_time_s": 0.0016071999998530373,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 590,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.2259384999924805,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 842,
+        "model_lb": 537,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 926,
+      "status": "VALID",
+      "wall_time_s": 0.0015037999983178452,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "5ceff07f7f235c23ae69b1717b2eabe055f9eb1d61d4f723a99a10063dcc6a0f",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 899,
+      "status": "VALID",
+      "wall_time_s": 0.0018668999982764944,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "5ceff07f7f235c23ae69b1717b2eabe055f9eb1d61d4f723a99a10063dcc6a0f",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 648,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.31089480000082403,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "5ceff07f7f235c23ae69b1717b2eabe055f9eb1d61d4f723a99a10063dcc6a0f",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 926,
+        "model_lb": 593,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 960,
+      "status": "VALID",
+      "wall_time_s": 0.0014784999948460609,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "c9482d4b369a979e483dc2d87e2629d500bbd4d314e2043f04bb3ecc8ba8c6d6",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 806,
+      "status": "VALID",
+      "wall_time_s": 0.0015297999925678596,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "c9482d4b369a979e483dc2d87e2629d500bbd4d314e2043f04bb3ecc8ba8c6d6",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 641,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.13705740000295918,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "c9482d4b369a979e483dc2d87e2629d500bbd4d314e2043f04bb3ecc8ba8c6d6",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 960,
+        "model_lb": 641,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "spt@giffler-thompson",
+      "makespan": 866,
+      "status": "VALID",
+      "wall_time_s": 0.0020737000013468787,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "9ee98659f3a3967b964643aa6c0befc967dcb08bb7e5bfbb5e33525c09516a43",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 799,
+      "status": "VALID",
+      "wall_time_s": 0.0023467000137316063,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "9ee98659f3a3967b964643aa6c0befc967dcb08bb7e5bfbb5e33525c09516a43",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 574,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.12433590000728145,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "9ee98659f3a3967b964643aa6c0befc967dcb08bb7e5bfbb5e33525c09516a43",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 866,
+        "model_lb": 537,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 862,
+      "status": "VALID",
+      "wall_time_s": 0.001969500008272007,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 915,
+      "status": "VALID",
+      "wall_time_s": 0.003273900001659058,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 635,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.25302910000027623,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 862,
+        "model_lb": 537,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1133,
+      "status": "VALID",
+      "wall_time_s": 0.0017191999941132963,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 858,
+      "status": "VALID",
+      "wall_time_s": 0.001990100005059503,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 738,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.6215671999962069,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1133,
+        "model_lb": 537,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1101,
+      "status": "VALID",
+      "wall_time_s": 0.002031099997111596,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 927,
+      "status": "VALID",
+      "wall_time_s": 0.0041258999990532175,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la04",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 789,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.6278515000012703,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1101,
+        "model_lb": 537,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "spt@giffler-thompson",
+      "makespan": 977,
+      "status": "VALID",
+      "wall_time_s": 0.0014343999937409535,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 621,
+      "status": "VALID",
+      "wall_time_s": 0.001663700008066371,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "baseline",
+      "condition_kind": "baseline",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 593,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.008711499991477467,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 977,
+        "model_lb": 593,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1077,
+      "status": "VALID",
+      "wall_time_s": 0.0021167999948374927,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "8020da731f90059449feb62a75357ae51130ecd8b5fdc94ce7b330dbe24cf23a",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 685,
+      "status": "VALID",
+      "wall_time_s": 0.0019038000027649105,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "8020da731f90059449feb62a75357ae51130ecd8b5fdc94ce7b330dbe24cf23a",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "util-all-1.1",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 654,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.011227399998460896,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "8020da731f90059449feb62a75357ae51130ecd8b5fdc94ce7b330dbe24cf23a",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1077,
+        "model_lb": 654,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "spt@giffler-thompson",
+      "makespan": 977,
+      "status": "VALID",
+      "wall_time_s": 0.002151599997887388,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "6c5a76f2b4fcde52ff19e7217d7907b4a770c09abcc99dd6751eb0708498d006",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 741,
+      "status": "VALID",
+      "wall_time_s": 0.0018305999983567744,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "6c5a76f2b4fcde52ff19e7217d7907b4a770c09abcc99dd6751eb0708498d006",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "util-m0-1.2",
+      "condition_kind": "utilization",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 713,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.009115299995755777,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "6c5a76f2b4fcde52ff19e7217d7907b4a770c09abcc99dd6751eb0708498d006",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 977,
+        "model_lb": 713,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "spt@giffler-thompson",
+      "makespan": 844,
+      "status": "VALID",
+      "wall_time_s": 0.0014396999904420227,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "fd01017b62e7d494f47e82cb566f71c66ebf2f89596ac29a3d229f2fb2aa0c6e",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 538,
+      "status": "VALID",
+      "wall_time_s": 0.0016373999969800934,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "fd01017b62e7d494f47e82cb566f71c66ebf2f89596ac29a3d229f2fb2aa0c6e",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "split-0.5",
+      "condition_kind": "machine-split",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 532,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.008288400000310503,
+      "num_jobs": 10,
+      "num_machines": 7,
+      "matrix_hash": "fd01017b62e7d494f47e82cb566f71c66ebf2f89596ac29a3d229f2fb2aa0c6e",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 844,
+        "model_lb": 532,
+        "ub_rule": "spt",
+        "with_unavailability": false
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 873,
+      "status": "VALID",
+      "wall_time_s": 0.0018967000069096684,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 686,
+      "status": "VALID",
+      "wall_time_s": 0.0019552000012481585,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.03",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 644,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.02053860000160057,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 873,
+        "model_lb": 593,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1021,
+      "status": "VALID",
+      "wall_time_s": 0.0017725999932736158,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 751,
+      "status": "VALID",
+      "wall_time_s": 0.0024561000027460977,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.05",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 675,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.6413733999943361,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1021,
+        "model_lb": 593,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "spt@giffler-thompson",
+      "makespan": 1048,
+      "status": "VALID",
+      "wall_time_s": 0.0026688999932957813,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "spt",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "mwkr@giffler-thompson",
+      "makespan": 767,
+      "status": "VALID",
+      "wall_time_s": 0.002152200002456084,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "rule": "mwkr",
+        "sgs": "giffler-thompson",
+        "seed": 0,
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    },
+    {
+      "base_instance": "la05",
+      "condition": "breakdown-0.07",
+      "condition_kind": "breakdown",
+      "solver": "cp-sat(w=1,seed=1)",
+      "makespan": 739,
+      "status": "OPTIMAL",
+      "wall_time_s": 0.14244549999420997,
+      "num_jobs": 10,
+      "num_machines": 5,
+      "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
+      "params": {
+        "time_limit_s": 10.0,
+        "num_workers": 1,
+        "seed": 1,
+        "horizon_ub": 1048,
+        "model_lb": 593,
+        "ub_rule": "spt",
+        "with_unavailability": true
+      },
+      "versions": {
+        "python": "3.12.3",
+        "jssp_workbench": "0.1.0",
+        "job_shop_lib": "1.7.2",
+        "ortools": "9.12.4544"
+      },
+      "achieved_unavailability": null
+    }
+  ]
+}

@@ -28,6 +28,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 
 from jssp_workbench.instance_io import InstanceData
+from jssp_workbench.perturbations import Unavailability, push_start_past_windows
 from jssp_workbench.solvers.base import SolverResult, record_versions
 from jssp_workbench.validation import ScheduledOp, assert_valid
 
@@ -76,8 +77,14 @@ def generate_schedule(
     sgs: SGSName = "giffler-thompson",
     seed: int | None = None,
     validate: bool = True,
+    unavailability: Unavailability | None = None,
 ) -> list[ScheduledOp]:
-    """Generate a feasible schedule with a priority rule under an explicit SGS."""
+    """Generate a feasible schedule with a priority rule under an explicit SGS.
+
+    With ``unavailability`` windows, an operation's start is pushed past any
+    downtime window it would otherwise overlap (deterministic machine-
+    availability model); windows are part of the validated feasibility check.
+    """
     if sgs not in ("giffler-thompson", "non-delay"):
         raise ValueError(f"unknown SGS {sgs!r}")
     rng = random.Random(seed) if seed is not None else None
@@ -89,16 +96,21 @@ def generate_schedule(
     machine_free = [0] * num_machines
     job_ready = [0] * num_jobs
     scheduled: list[ScheduledOp] = []
-    remaining = num_jobs * num_machines
+    # Generalized instances (machine-split) have fewer ops per job than machines.
+    remaining = sum(len(row) for row in instance.machines_matrix)
 
     while remaining:
         candidates: list[_Candidate] = []
-        for j, k in enumerate(next_op):
-            if k >= num_machines:
+        for j in range(num_jobs):
+            k = next_op[j]
+            if k >= len(instance.machines_matrix[j]):
                 continue
             mid = instance.machines_matrix[j][k]
             dur = instance.duration_matrix[j][k]
-            est = max(machine_free[mid], job_ready[j])
+            raw_est = max(machine_free[mid], job_ready[j])
+            est = raw_est
+            if unavailability and unavailability.get(mid):
+                est = push_start_past_windows(raw_est, dur, unavailability[mid])
             candidates.append(
                 _Candidate(
                     job_id=j,
@@ -136,7 +148,7 @@ def generate_schedule(
         remaining -= 1
 
     if validate:
-        assert_valid(instance, scheduled)
+        assert_valid(instance, scheduled, unavailability=unavailability)
     return scheduled
 
 
@@ -145,10 +157,13 @@ def solve_with_rule(
     rule: RuleName,
     sgs: SGSName = "giffler-thompson",
     seed: int | None = None,
+    unavailability: Unavailability | None = None,
 ) -> SolverResult:
     """Run a dispatch rule and return a fully-provenance-tagged result."""
     t0 = time.perf_counter()
-    ops = generate_schedule(instance, rule=rule, sgs=sgs, seed=seed, validate=True)
+    ops = generate_schedule(
+        instance, rule=rule, sgs=sgs, seed=seed, validate=True, unavailability=unavailability
+    )
     wall = time.perf_counter() - t0
     return SolverResult(
         solver=f"{rule}@{sgs}",
@@ -158,7 +173,12 @@ def solve_with_rule(
         status="VALID",
         wall_time_s=wall,
         best_bound=None,
-        params={"rule": rule, "sgs": sgs, "seed": seed},
+        params={
+            "rule": rule,
+            "sgs": sgs,
+            "seed": seed,
+            "with_unavailability": unavailability is not None,
+        },
         versions=record_versions(),
         schedule=ops,
     )

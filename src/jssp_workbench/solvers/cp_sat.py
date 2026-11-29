@@ -23,6 +23,7 @@ import time
 from ortools.sat.python import cp_model
 
 from jssp_workbench.instance_io import InstanceData
+from jssp_workbench.perturbations import Unavailability
 from jssp_workbench.solvers.base import SolverResult, record_versions
 from jssp_workbench.solvers.dispatch import generate_schedule
 from jssp_workbench.validation import ScheduledOp, assert_valid
@@ -43,17 +44,23 @@ class CPSATSolver:
         self.seed = seed
         self.ub_rule = ub_rule
 
-    def solve(self, instance: InstanceData) -> SolverResult:
+    def solve(
+        self, instance: InstanceData, unavailability: Unavailability | None = None
+    ) -> SolverResult:
         num_jobs, num_machines = instance.num_jobs, instance.num_machines
 
-        # Tight bounds: LB from job/machine loads, UB from a greedy SPT schedule.
-        ub_schedule = generate_schedule(instance, self.ub_rule, "giffler-thompson")
+        # Tight bounds: LB from job/machine loads, UB from a greedy SPT schedule
+        # computed under the same availability windows (downtime only pushes
+        # completion later, so the UB remains valid).
+        ub_schedule = generate_schedule(
+            instance, self.ub_rule, "giffler-thompson", unavailability=unavailability
+        )
         ub = max(op.end for op in ub_schedule)
         lb_jobs = max(sum(row) for row in instance.duration_matrix)
         machine_load = [0] * num_machines
         for j in range(num_jobs):
-            for k in range(num_machines):
-                machine_load[instance.machines_matrix[j][k]] += instance.duration_matrix[j][k]
+            for k, mid in enumerate(instance.machines_matrix[j]):
+                machine_load[mid] += instance.duration_matrix[j][k]
         lb = max(lb_jobs, max(machine_load))
         lb = max(lb, 1)  # guard for degenerate all-zero instances (orb07-like)
 
@@ -61,25 +68,39 @@ class CPSATSolver:
         starts: dict[tuple[int, int], object] = {}
         ends: dict[tuple[int, int], object] = {}
         machine_intervals: dict[int, list] = {m: [] for m in range(num_machines)}
+        job_last_end: list = []
 
+        # Iterate actual operations per job (generalized instances have fewer
+        # ops per job than machines after a machine-split).
         for j in range(num_jobs):
-            for k in range(num_machines):
-                mid = instance.machines_matrix[j][k]
-                dur = instance.duration_matrix[j][k]
+            row = instance.machines_matrix[j]
+            durs = instance.duration_matrix[j]
+            prev_end = None
+            for k, mid in enumerate(row):
+                dur = durs[k]
                 s = model.new_int_var(0, ub, f"s_{j}_{k}")
                 e = model.new_int_var(0, ub, f"e_{j}_{k}")
                 iv = model.new_interval_var(s, dur, e, f"iv_{j}_{k}")
                 starts[(j, k)] = s
                 ends[(j, k)] = e
                 machine_intervals[mid].append(iv)
-                if k > 0:
-                    model.add(starts[(j, k)] >= ends[(j, k - 1)])
+                if prev_end is not None:
+                    model.add(s >= prev_end)
+                prev_end = e
+            job_last_end.append(prev_end)
 
         for mid in range(num_machines):
+            if unavailability:
+                for i, (s, e) in enumerate(unavailability.get(mid, [])):
+                    machine_intervals[mid].append(
+                        model.new_fixed_size_interval_var(
+                            model.new_constant(s), e - s, f"unav_{mid}_{i}"
+                        )
+                    )
             model.add_no_overlap(machine_intervals[mid])
 
         makespan = model.new_int_var(lb, ub, "makespan")
-        model.add_max_equality(makespan, [ends[(j, num_machines - 1)] for j in range(num_jobs)])
+        model.add_max_equality(makespan, [e for e in job_last_end if e is not None])
         model.minimize(makespan)
 
         solver = cp_model.CpSolver()
@@ -100,13 +121,13 @@ class CPSATSolver:
 
         ops: list[ScheduledOp] = []
         for j in range(num_jobs):
-            for k in range(num_machines):
+            for k, mid in enumerate(instance.machines_matrix[j]):
                 start = solver.value(starts[(j, k)])  # type: ignore[arg-type]
                 ops.append(
                     ScheduledOp(
                         job_id=j,
                         position=k,
-                        machine_id=instance.machines_matrix[j][k],
+                        machine_id=mid,
                         start=start,
                         end=start + instance.duration_matrix[j][k],
                     )
@@ -129,6 +150,7 @@ class CPSATSolver:
                 "horizon_ub": ub,
                 "model_lb": lb,
                 "ub_rule": self.ub_rule,
+                "with_unavailability": unavailability is not None,
             },
             versions=record_versions(),
             schedule=ops,
