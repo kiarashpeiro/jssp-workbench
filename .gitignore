@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Experiment artifacts (leaderboard runs are reproducible, not committed raw)
+results/
+runs/
+data/cache/
+*.gif
+*.mp4
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jssp-workbench"
+version = "0.1.0"
+description = "Reproducible Job Shop Scheduling benchmark hub: CP-SAT vs dispatch rules vs (optional) RL policies, with out-of-distribution evaluation and a pinned, Docker-reproducible leaderboard."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "JSSP Workbench contributors" }]
+keywords = [
+  "job-shop-scheduling",
+  "benchmark",
+  "cp-sat",
+  "ortools",
+  "dispatching-rules",
+  "reinforcement-learning",
+  "reproducibility",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "job-shop-lib==1.7.2",
+  "ortools==9.12.4544",
+  "fastapi==0.165.0",
+  "uvicorn[standard]==0.55.0",
+  "pydantic==2.14.4",
+  "pandas==3.1.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "httpx==0.29.0",
+  "ruff==0.17.6",
+]
+
+[project.scripts]
+jssp-serve = "jssp_workbench.webapp.main:serve"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jssp_workbench"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
