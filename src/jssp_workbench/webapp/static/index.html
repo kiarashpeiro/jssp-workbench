@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JSSP Workbench</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>JSSP Workbench</h1>
+    <p class="subtitle">CP-SAT vs dispatch rules — upload an instance, race solvers, watch the Gantt.</p>
+  </header>
+
+  <main>
+    <section id="setup" class="card">
+      <h2>1 · Instance</h2>
+      <div class="row">
+        <label>Bundled instance
+          <select id="instance-name"></select>
+        </label>
+        <span class="or">— or —</span>
+        <label>Upload (Taillard format)
+          <textarea id="upload-text" rows="6" placeholder="Paste a Taillard-format instance…"></textarea>
+        </label>
+      </div>
+      <div class="row">
+        <label>CP-SAT time limit (s)
+          <input id="time-limit" type="number" value="5" min="1" max="600" />
+        </label>
+        <label class="checkbox">
+          <input id="with-cp-sat" type="checkbox" checked /> run CP-SAT
+        </label>
+        <button id="race-btn">Race solvers</button>
+      </div>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h2>2 · Leaderboard</h2>
+      <p id="instance-meta" class="meta"></p>
+      <table id="results-table">
+        <thead>
+          <tr><th>Solver</th><th>Makespan</th><th>Status</th><th>Wall time (s)</th><th>Bound</th><th>Gap %</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="gantt" class="card hidden">
+      <h2>3 · Gantt</h2>
+      <div class="row">
+        <select id="gantt-solver"></select>
+        <button id="png-btn">Static chart</button>
+        <button id="gif-btn">Animate</button>
+        <span id="gantt-status" class="meta"></span>
+      </div>
+      <img id="gantt-img" alt="Gantt chart" />
+    </section>
+  </main>
+
+  <footer>
+    <p>Every schedule is verified by an independent feasibility validator before display.
+       Pinned environment: see <code>results/</code> and the Docker image.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

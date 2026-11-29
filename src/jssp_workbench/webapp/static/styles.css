@@ -1,0 +1,76 @@
+:root {
+  --bg: #0f1115;
+  --card: #171a21;
+  --text: #e8eaf0;
+  --muted: #9aa3b2;
+  --accent: #4f8cff;
+  --border: #2a2f3a;
+  --best: #1d3a1f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  max-width: 960px;
+  margin-inline: auto;
+  padding: 1rem 1.5rem 3rem;
+}
+
+header h1 { margin: 0.4rem 0 0.2rem; font-size: 1.7rem; }
+.subtitle { color: var(--muted); margin: 0 0 1rem; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.card h2 { margin: 0 0 0.8rem; font-size: 1.1rem; color: var(--accent); }
+
+.row { display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap; }
+.row label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.85rem; color: var(--muted); }
+.row .or { color: var(--muted); align-self: center; }
+.row .checkbox { flex-direction: row; align-items: center; gap: 0.4rem; }
+
+select, input[type="number"], textarea {
+  background: #0c0e12;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.45rem 0.6rem;
+  font: inherit;
+}
+textarea { width: 320px; resize: vertical; }
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.55rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.1); }
+button:disabled { opacity: 0.6; cursor: wait; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+th, td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+tr.best td { background: var(--best); }
+
+.meta { color: var(--muted); font-size: 0.85rem; }
+
+#gantt-img { max-width: 100%; border-radius: 8px; margin-top: 0.8rem; display: none; }
+#gantt-img[src] { display: block; }
+
+footer { color: var(--muted); font-size: 0.8rem; }
+
+.hidden { display: none; }
