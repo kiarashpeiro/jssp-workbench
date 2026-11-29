@@ -190,42 +190,83 @@ def parse_jobshop1(text: str) -> dict[str, InstanceData]:
 
 
 def parse_taillard(text: str, name: str = "") -> InstanceData:
-    """Parse a Taillard 1993 raw instance (header: jobs machines time_unit ub lb)."""
+    """Parse a Taillard-format instance, auto-detecting the two variants in the wild:
+
+    - **Native** (mistic.heig-vd.ch/taillard, jjvh ``specification=taillard``):
+      header ``<jobs> <machines> <time_seed> <machine_seed> <ub> <lb>`` (6 ints),
+      then a ``Times`` duration matrix, then a ``Machines`` matrix with
+      **1-based** machine ids, which are converted to 0-based on load.
+    - **Standard pairs** (OR-Library style, jjvh ``specification=standard``):
+      header ``<jobs> <machines> <time_unit> <ub> <lb>`` (5 ints), then
+      ``(machine_id duration)`` pairs per operation with **0-based** machine ids.
+    """
     lines = [ln for ln in text.splitlines() if not ln.lstrip().startswith("#")]
     header_idx: int | None = None
+    header: list[int] = []
     for i, raw in enumerate(lines):
         nums = _numeric_line(raw)
         if nums is not None:
-            if len(nums) != 5:
+            if len(nums) not in (5, 6):
                 raise ValueError(
-                    "Taillard header must have 5 ints: jobs machines time_unit ub lb"
+                    f"Taillard header must have 5 ints (pairs variant) or 6 ints "
+                    f"(native variant), got {len(nums)}"
                 )
             header_idx = i
+            header = nums
             break
     if header_idx is None:
         raise ValueError("no Taillard header line found")
-    jobs, machines, _unit, ub, lb = _numeric_line(lines[header_idx]) or []
-    if jobs <= 0 or machines <= 0:
-        raise ValueError(f"Taillard header has non-positive sizes: {jobs}x{machines}")
-    tokens: list[int] = []
-    for raw in lines[header_idx + 1 :]:
-        nums = _numeric_line(raw)
-        if nums is None:
-            continue
-        tokens.extend(nums)
-        if len(tokens) >= jobs * machines * 2:
-            break
-    if len(tokens) != jobs * machines * 2:
-        raise ValueError(
-            f"Taillard instance: got {len(tokens)} operation ints, "
-            f"expected {jobs * machines * 2}"
-        )
-    machines_m, durations = _matrices_from_pairs(tokens, jobs, machines)
+
+    cursor = header_idx + 1
+
+    def collect_tokens(count: int) -> list[int]:
+        """Read the next ``count`` integers, resuming from the previous call's cursor."""
+        nonlocal cursor
+        tokens: list[int] = []
+        while cursor < len(lines) and len(tokens) < count:
+            nums = _numeric_line(lines[cursor])
+            cursor += 1
+            if nums is None:
+                continue
+            tokens.extend(nums)
+            if len(tokens) > count:
+                raise ValueError(
+                    f"Taillard instance: token stream overran expected {count} ints"
+                )
+        if len(tokens) < count:
+            raise ValueError(
+                f"Taillard instance ended early: got {len(tokens)} ints, expected {count}"
+            )
+        return tokens
+
+    if len(header) == 6:
+        jobs, machines, time_seed, machine_seed, ub, lb = header
+        durations_flat = collect_tokens(jobs * machines)
+        machines_flat = collect_tokens(jobs * machines)
+        if any(mid < 1 or mid > machines for mid in machines_flat):
+            raise ValueError("native Taillard Machines matrix has out-of-range 1-based ids")
+        durations = [
+            durations_flat[j * machines : (j + 1) * machines] for j in range(jobs)
+        ]
+        machines_m = [
+            [machines_flat[j * machines + k] - 1 for k in range(machines)]
+            for j in range(jobs)
+        ]
+        metadata = {
+            "upper_bound": ub,
+            "lower_bound": lb,
+            "time_seed": time_seed,
+            "machine_seed": machine_seed,
+            "source_format": "taillard-native",
+        }
+    else:
+        jobs, machines, _unit, ub, lb = header
+        tokens = collect_tokens(jobs * machines * 2)
+        machines_m, durations = _matrices_from_pairs(tokens, jobs, machines)
+        metadata = {"upper_bound": ub, "lower_bound": lb, "source_format": "taillard-pairs"}
+
     inst = InstanceData(
-        name=name,
-        machines_matrix=machines_m,
-        duration_matrix=durations,
-        metadata={"upper_bound": ub, "lower_bound": lb, "source_format": "taillard"},
+        name=name, machines_matrix=machines_m, duration_matrix=durations, metadata=metadata
     )
     inst.validate()
     return inst

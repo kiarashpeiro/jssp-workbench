@@ -140,6 +140,25 @@ def test_taillard_rejects_bad_header() -> None:
         parse_taillard("6 6\n0 3 1 6\n")
 
 
+def test_taillard_native_format_with_1_based_machines() -> None:
+    """Native variant (mistic.heig-vd.ch): 6-int header, Times then Machines matrix.
+
+    Uses ft06 converted to native layout; machine ids are 1-based in the file.
+    """
+    native = load_native("ft06")
+    lines = [f"{native.num_jobs} {native.num_machines} 1 1 55 55"]
+    for row in native.duration_matrix:
+        lines.append(" ".join(map(str, row)))
+    for row in native.machines_matrix:
+        lines.append(" ".join(str(mid + 1) for mid in row))  # 1-based
+    text = "\n".join(lines) + "\n"
+
+    parsed = parse_taillard(text, name="ft06-native")
+    assert compare_matrices(parsed, native)
+    assert parsed.metadata["source_format"] == "taillard-native"
+    assert parsed.metadata["upper_bound"] == 55
+
+
 def test_matrix_hash_stability() -> None:
     inst = load_native("ft06")
     again = InstanceData(
