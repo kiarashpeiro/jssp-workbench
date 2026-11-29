@@ -38,11 +38,11 @@ BKS_TABLE: dict[str, tuple[int, bool, str]] = {
     "orb03": (1005, True, "jjvh archive"),
     "orb04": (1005, True, "jjvh archive"),
     "orb05": (887, True, "jjvh archive"),
-    "swv01": (1407, True, "jjvh archive (Opt.); Taillard best_lb_up.txt"),
-    "swv02": (1475, True, "jjvh archive (Opt.); Taillard best_lb_up.txt"),
-    "swv03": (1398, True, "jjvh archive (Opt.); Taillard best_lb_up.txt"),
-    "swv04": (1464, True, "jjvh archive (Opt.); Taillard best_lb_up.txt"),
-    "swv05": (1424, True, "jjvh archive (Opt.); Taillard best_lb_up.txt"),
+    "swv01": (1407, True, "jjvh archive (Opt.)"),
+    "swv02": (1475, True, "jjvh archive (Opt.)"),
+    "swv03": (1398, True, "jjvh archive (Opt.)"),
+    "swv04": (1464, True, "jjvh archive (Opt.)"),
+    "swv05": (1424, True, "jjvh archive (Opt.)"),
     "yn1": (884, True, "jjvh archive"),
     "yn2": (904, False, "jjvh archive (LB 870)"),
     "yn3": (892, False, "jjvh archive (LB 859)"),
@@ -110,10 +110,16 @@ def bks_for(name: str, native_metadata: dict | None = None) -> dict:
             cross_checked = True
             if lower is None and native_lb is not None:
                 lower = native_lb
-        elif native_opt is not None:
-            best, is_optimal = native_opt, True
-            source = "job_shop_lib 1.7.2 bundled metadata"
-            compared.append("optimum")
+        else:
+            # No table entry: fall back to native metadata when it proves
+            # optimality, and always pass through the native lower bound.
+            if native_opt is not None:
+                best, is_optimal = native_opt, True
+                source = "job_shop_lib 1.7.2 bundled metadata"
+                compared.append("optimum")
+            if native_lb is not None:
+                compared.append("lower_bound")
+                lower = native_lb
 
     return {
         "name": name,

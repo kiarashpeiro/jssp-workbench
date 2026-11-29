@@ -104,11 +104,12 @@ def race(req: RaceRequest) -> dict[str, Any]:
     """Race dispatch rules and CP-SAT on one instance; every schedule validated."""
     if req.upload_text and len(req.upload_text) > MAX_UPLOAD_CHARS:
         raise HTTPException(status_code=413, detail="upload too large")
-    rules = [r for r in req.rules if r in ("spt", "mwkr", "random")]
-    if req.rules and not rules:
-        raise HTTPException(status_code=400, detail=f"unknown rules {req.rules!r}")
-    if not rules and not req.with_cp_sat:
+    unknown = [r for r in req.rules if r not in ("spt", "mwkr", "random")]
+    if unknown:
+        raise HTTPException(status_code=400, detail=f"unknown rules {unknown!r}")
+    if not req.rules and not req.with_cp_sat:
         raise HTTPException(status_code=400, detail="select at least one solver to race")
+    rules = req.rules
     inst = resolve_instance(req)
     if inst.num_jobs * sum(len(row) for row in inst.machines_matrix) > MAX_OPS_FOR_RACE:
         raise HTTPException(

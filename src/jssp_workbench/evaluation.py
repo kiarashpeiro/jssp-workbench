@@ -32,12 +32,19 @@ from jssp_workbench.perturbations import (
 )
 from jssp_workbench.solvers import CPSATSolver, solve_with_rule
 
-ConditionTransform = Callable[[InstanceData], tuple[InstanceData, Unavailability | None]]
+ConditionTransform = Callable[
+    [InstanceData], tuple[InstanceData, Unavailability | None, dict]
+]
 
 
 @dataclass(frozen=True)
 class Condition:
-    """A named shift applied to an instance before evaluation."""
+    """A named shift applied to an instance before evaluation.
+
+    ``transform`` returns ``(perturbed_instance, unavailability, meta)`` where
+    ``meta`` records condition context (e.g., achieved downtime fraction and
+    window count) that is persisted verbatim into every eval record.
+    """
 
     name: str
     kind: str  # "baseline" | "utilization" | "machine-split" | "breakdown"
@@ -59,38 +66,45 @@ class EvalRecord:
     params: dict = field(default_factory=dict)
     versions: dict = field(default_factory=dict)
     achieved_unavailability: float | None = None
+    condition_meta: dict = field(default_factory=dict)
 
 
 def baseline_condition() -> Condition:
-    return Condition("baseline", "baseline", lambda inst: (inst, None))
+    return Condition("baseline", "baseline", lambda inst: (inst, None, {}))
 
 
 def utilization_condition(
     scale: float, machines: list[int] | None = None
 ) -> Condition:
-    def transform(inst: InstanceData) -> tuple[InstanceData, Unavailability | None]:
-        return scale_machine_durations(inst, scale, machines), None
+    def transform(inst: InstanceData) -> tuple[InstanceData, Unavailability | None, dict]:
+        return scale_machine_durations(inst, scale, machines), None, {}
 
     label = f"util{'-all' if machines is None else '-m' + ''.join(map(str, machines))}-{scale:g}"
     return Condition(label, "utilization", transform)
 
 
 def split_condition(fraction: float = 0.5, seed: int = 11) -> Condition:
-    def transform(inst: InstanceData) -> tuple[InstanceData, Unavailability | None]:
+    def transform(inst: InstanceData) -> tuple[InstanceData, Unavailability | None, dict]:
         count = max(1, int(round(inst.num_machines * fraction)))
-        return split_machines(inst, list(range(count)), random.Random(seed)), None
+        return split_machines(inst, list(range(count)), random.Random(seed)), None, {}
 
     return Condition(f"split-{fraction:g}", "machine-split", transform)
 
 
 def breakdown_condition(target: float, seed: int = 7) -> Condition:
-    def transform(inst: InstanceData) -> tuple[InstanceData, Unavailability | None]:
+    def transform(inst: InstanceData) -> tuple[InstanceData, Unavailability | None, dict]:
         probe = solve_with_rule(inst, "spt")  # horizon hint from a cheap feasible schedule
         horizon = max(op.end for op in probe.schedule)
         windows, achieved = make_unavailability(
             inst.num_machines, target, horizon, random.Random(seed)
         )
-        return inst, windows
+        meta = {
+            "target_unavailability": target,
+            "achieved_unavailability": achieved,
+            "num_windows": sum(len(ws) for ws in windows.values()),
+            "horizon_hint": horizon,
+        }
+        return inst, windows, meta
 
     return Condition(f"breakdown-{target:g}", "breakdown", transform)
 
@@ -113,7 +127,7 @@ def run_matrix(
     for name in instance_names:
         inst = load_native(name)
         for cond in conditions:
-            perturbed, windows = cond.transform(inst)
+            perturbed, windows, cond_meta = cond.transform(inst)
             for rule in specs.rules:
                 result = solve_with_rule(
                     perturbed, rule, specs.sgs, seed=0, unavailability=windows
@@ -132,7 +146,8 @@ def run_matrix(
                         matrix_hash=perturbed.matrix_hash(),
                         params=dict(result.params),
                         versions=dict(result.versions),
-                        achieved_unavailability=None,
+                        achieved_unavailability=cond_meta.get("achieved_unavailability"),
+                        condition_meta=dict(cond_meta),
                     )
                 )
             if specs.cp_sat is not None:
@@ -151,7 +166,8 @@ def run_matrix(
                         matrix_hash=perturbed.matrix_hash(),
                         params=dict(result.params),
                         versions=dict(result.versions),
-                        achieved_unavailability=None,
+                        achieved_unavailability=cond_meta.get("achieved_unavailability"),
+                        condition_meta=dict(cond_meta),
                     )
                 )
     return records

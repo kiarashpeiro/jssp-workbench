@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T05:04:44Z",
+  "generated_utc": "2026-11-29T17:02:14Z",
   "ortools": "9.12.4544",
   "job_shop_lib": "1.7.2",
   "orlib_jobshop1_sha256": "7f36d103332f94cfdeb76358e40927a57cfa7a426ebeaabd4de666350c69f028",
@@ -689,7 +689,7 @@
         "best_known": 1407,
         "is_optimal": true,
         "lower_bound": 1407,
-        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "source": "jjvh archive (Opt.)",
         "cross_checked": true,
         "cross_check_fields": [
           "optimum",
@@ -709,7 +709,7 @@
         "best_known": 1475,
         "is_optimal": true,
         "lower_bound": 1475,
-        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "source": "jjvh archive (Opt.)",
         "cross_checked": true,
         "cross_check_fields": [
           "optimum",
@@ -729,7 +729,7 @@
         "best_known": 1398,
         "is_optimal": true,
         "lower_bound": 1398,
-        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "source": "jjvh archive (Opt.)",
         "cross_checked": true,
         "cross_check_fields": [
           "optimum",
@@ -749,7 +749,7 @@
         "best_known": 1464,
         "is_optimal": true,
         "lower_bound": 1464,
-        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "source": "jjvh archive (Opt.)",
         "cross_checked": true,
         "cross_check_fields": [
           "optimum",
@@ -769,7 +769,7 @@
         "best_known": 1424,
         "is_optimal": true,
         "lower_bound": 1424,
-        "source": "jjvh archive (Opt.); Taillard best_lb_up.txt",
+        "source": "jjvh archive (Opt.)",
         "cross_checked": true,
         "cross_check_fields": [
           "optimum",

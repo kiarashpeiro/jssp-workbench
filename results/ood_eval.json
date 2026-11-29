@@ -26,7 +26,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 94,
       "status": "VALID",
-      "wall_time_s": 0.0009143000061158091,
+      "wall_time_s": 0.0008427000002484419,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -42,7 +42,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -51,7 +52,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 58,
       "status": "VALID",
-      "wall_time_s": 0.0008372000011149794,
+      "wall_time_s": 0.0010075000000142609,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -67,7 +68,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -76,7 +78,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 55,
       "status": "OPTIMAL",
-      "wall_time_s": 0.033465899992734194,
+      "wall_time_s": 0.03367949999983466,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -95,7 +97,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -104,7 +107,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 104,
       "status": "VALID",
-      "wall_time_s": 0.0007805999921401963,
+      "wall_time_s": 0.0007365999999819905,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "9e912dff0b24d5d3c5998b202212b0d6f9c1e381937b599cc5de37d8d53a113c",
@@ -120,7 +123,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -129,7 +133,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 66,
       "status": "VALID",
-      "wall_time_s": 0.000859800013131462,
+      "wall_time_s": 0.0007851999998820247,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "9e912dff0b24d5d3c5998b202212b0d6f9c1e381937b599cc5de37d8d53a113c",
@@ -145,7 +149,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -154,7 +159,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 62,
       "status": "OPTIMAL",
-      "wall_time_s": 0.01690809999126941,
+      "wall_time_s": 0.015221799999835639,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "9e912dff0b24d5d3c5998b202212b0d6f9c1e381937b599cc5de37d8d53a113c",
@@ -173,7 +178,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -182,7 +188,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 93,
       "status": "VALID",
-      "wall_time_s": 0.0009999000030802563,
+      "wall_time_s": 0.0009514999997008999,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "7ba2178d59100b6e3361dd962049a1bd1d227746771095e6bc2a29e36840e41f",
@@ -198,7 +204,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -207,7 +214,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 59,
       "status": "VALID",
-      "wall_time_s": 0.0013484999944921583,
+      "wall_time_s": 0.0009117999998125015,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "7ba2178d59100b6e3361dd962049a1bd1d227746771095e6bc2a29e36840e41f",
@@ -223,7 +230,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -232,7 +240,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 58,
       "status": "OPTIMAL",
-      "wall_time_s": 0.009603700003935955,
+      "wall_time_s": 0.00907310000002326,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "7ba2178d59100b6e3361dd962049a1bd1d227746771095e6bc2a29e36840e41f",
@@ -251,7 +259,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -260,7 +269,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 79,
       "status": "VALID",
-      "wall_time_s": 0.0011049000022467226,
+      "wall_time_s": 0.0008634000000711239,
       "num_jobs": 6,
       "num_machines": 9,
       "matrix_hash": "71e070984f3e19b250b8bbc183a8c5caf9ee9f586496f0638c8e88bf4040965b",
@@ -276,7 +285,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -285,7 +295,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 56,
       "status": "VALID",
-      "wall_time_s": 0.0008959999977378175,
+      "wall_time_s": 0.0013850000000275031,
       "num_jobs": 6,
       "num_machines": 9,
       "matrix_hash": "71e070984f3e19b250b8bbc183a8c5caf9ee9f586496f0638c8e88bf4040965b",
@@ -301,7 +311,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -310,7 +321,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 53,
       "status": "OPTIMAL",
-      "wall_time_s": 0.009193299993057735,
+      "wall_time_s": 0.09157019999975091,
       "num_jobs": 6,
       "num_machines": 9,
       "matrix_hash": "71e070984f3e19b250b8bbc183a8c5caf9ee9f586496f0638c8e88bf4040965b",
@@ -329,7 +340,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "ft06",
@@ -338,7 +350,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 94,
       "status": "VALID",
-      "wall_time_s": 0.0008501999982399866,
+      "wall_time_s": 0.002903500000229542,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -354,7 +366,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.031914893617021274,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.031914893617021274,
+        "num_windows": 6,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -363,7 +381,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 61,
       "status": "VALID",
-      "wall_time_s": 0.000995199996395968,
+      "wall_time_s": 0.001647300000058749,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -379,7 +397,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.031914893617021274,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.031914893617021274,
+        "num_windows": 6,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -388,7 +412,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 61,
       "status": "OPTIMAL",
-      "wall_time_s": 0.007768600000417791,
+      "wall_time_s": 0.012652200000047742,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -407,7 +431,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.031914893617021274,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.031914893617021274,
+        "num_windows": 6,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -416,7 +446,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 95,
       "status": "VALID",
-      "wall_time_s": 0.0012241999938851222,
+      "wall_time_s": 0.0008956000001489883,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -432,7 +462,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05319148936170213,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05319148936170213,
+        "num_windows": 6,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -441,7 +477,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 66,
       "status": "VALID",
-      "wall_time_s": 0.001163499997346662,
+      "wall_time_s": 0.001082600000245293,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -457,7 +493,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05319148936170213,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05319148936170213,
+        "num_windows": 6,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -466,7 +508,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 60,
       "status": "OPTIMAL",
-      "wall_time_s": 0.008449900007690303,
+      "wall_time_s": 0.007996999999704713,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -485,7 +527,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05319148936170213,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05319148936170213,
+        "num_windows": 6,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -494,7 +542,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 94,
       "status": "VALID",
-      "wall_time_s": 0.0009209999989252537,
+      "wall_time_s": 0.0008387999996557483,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -510,7 +558,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07446808510638298,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07446808510638298,
+        "num_windows": 8,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -519,7 +573,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 84,
       "status": "VALID",
-      "wall_time_s": 0.0010406000073999166,
+      "wall_time_s": 0.0009130999997069011,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -535,7 +589,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07446808510638298,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07446808510638298,
+        "num_windows": 8,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "ft06",
@@ -544,7 +604,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 64,
       "status": "OPTIMAL",
-      "wall_time_s": 0.013012800001888536,
+      "wall_time_s": 0.012071999999989202,
       "num_jobs": 6,
       "num_machines": 6,
       "matrix_hash": "dcf1d97a309b69d2dafa02e3e1425d76ca4e4ae5c72c0fd7eddfb1cfd585c8de",
@@ -563,7 +623,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07446808510638298,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07446808510638298,
+        "num_windows": 8,
+        "horizon_hint": 94
+      }
     },
     {
       "base_instance": "la01",
@@ -572,7 +638,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1075,
       "status": "VALID",
-      "wall_time_s": 0.0016270999913103878,
+      "wall_time_s": 0.0014479999999821302,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -588,7 +654,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -597,7 +664,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 735,
       "status": "VALID",
-      "wall_time_s": 0.0021558000007644296,
+      "wall_time_s": 0.0016531999999642721,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -613,7 +680,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -622,7 +690,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 666,
       "status": "OPTIMAL",
-      "wall_time_s": 0.09029279999958817,
+      "wall_time_s": 0.07807249999996202,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -641,7 +709,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -650,7 +719,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1183,
       "status": "VALID",
-      "wall_time_s": 0.0017568000039318576,
+      "wall_time_s": 0.0019631999998637184,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "65201ea6c0425082fa52c8e5abd8c5e102c4fb3ba5626c65836d37263b6ef10a",
@@ -666,7 +735,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -675,7 +745,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 809,
       "status": "VALID",
-      "wall_time_s": 0.001661500005866401,
+      "wall_time_s": 0.0019081999998888932,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "65201ea6c0425082fa52c8e5abd8c5e102c4fb3ba5626c65836d37263b6ef10a",
@@ -691,7 +761,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -700,7 +771,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 735,
       "status": "OPTIMAL",
-      "wall_time_s": 0.07807909999974072,
+      "wall_time_s": 0.07084690000010596,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "65201ea6c0425082fa52c8e5abd8c5e102c4fb3ba5626c65836d37263b6ef10a",
@@ -719,7 +790,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -728,7 +800,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 916,
       "status": "VALID",
-      "wall_time_s": 0.0021493999956874177,
+      "wall_time_s": 0.0014608000001317123,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c5d9317a9aeb347f065188ec2d61e7246f4cdd74dd48d8aed6ba01fd58d6590a",
@@ -744,7 +816,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -753,7 +826,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 737,
       "status": "VALID",
-      "wall_time_s": 0.0020403000089572743,
+      "wall_time_s": 0.001674399999956222,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c5d9317a9aeb347f065188ec2d61e7246f4cdd74dd48d8aed6ba01fd58d6590a",
@@ -769,7 +842,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -778,7 +852,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 731,
       "status": "OPTIMAL",
-      "wall_time_s": 0.07300509999913629,
+      "wall_time_s": 0.06885049999982584,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c5d9317a9aeb347f065188ec2d61e7246f4cdd74dd48d8aed6ba01fd58d6590a",
@@ -797,7 +871,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -806,7 +881,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 880,
       "status": "VALID",
-      "wall_time_s": 0.001596999994944781,
+      "wall_time_s": 0.0016265999997813196,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "30a3dcede3ce9ba7d84fd45fbadff1894d6452d55a73ac502c03db31be3c5d57",
@@ -822,7 +897,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -831,7 +907,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 735,
       "status": "VALID",
-      "wall_time_s": 0.0017980999982682988,
+      "wall_time_s": 0.0017879000001812528,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "30a3dcede3ce9ba7d84fd45fbadff1894d6452d55a73ac502c03db31be3c5d57",
@@ -847,7 +923,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -856,7 +933,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 666,
       "status": "OPTIMAL",
-      "wall_time_s": 0.09067890000005718,
+      "wall_time_s": 0.08083970000006957,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "30a3dcede3ce9ba7d84fd45fbadff1894d6452d55a73ac502c03db31be3c5d57",
@@ -875,7 +952,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la01",
@@ -884,7 +962,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1125,
       "status": "VALID",
-      "wall_time_s": 0.0030650999979116023,
+      "wall_time_s": 0.002248299999791925,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -900,7 +978,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030697674418604652,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030697674418604652,
+        "num_windows": 18,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -909,7 +993,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 924,
       "status": "VALID",
-      "wall_time_s": 0.0029873000021325424,
+      "wall_time_s": 0.0028272999998080195,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -925,7 +1009,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030697674418604652,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030697674418604652,
+        "num_windows": 18,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -934,7 +1024,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 719,
       "status": "OPTIMAL",
-      "wall_time_s": 0.38311650000105146,
+      "wall_time_s": 0.35646349999979066,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -953,7 +1043,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030697674418604652,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030697674418604652,
+        "num_windows": 18,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -962,7 +1058,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1172,
       "status": "VALID",
-      "wall_time_s": 0.0018673000013222918,
+      "wall_time_s": 0.0019889999998667918,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -978,7 +1074,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05023255813953489,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05023255813953489,
+        "num_windows": 25,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -987,7 +1089,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 905,
       "status": "VALID",
-      "wall_time_s": 0.002107899999828078,
+      "wall_time_s": 0.002242800000203715,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -1003,7 +1105,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05023255813953489,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05023255813953489,
+        "num_windows": 25,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -1012,7 +1120,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 815,
       "status": "OPTIMAL",
-      "wall_time_s": 0.11240369999723043,
+      "wall_time_s": 0.1115628999996261,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -1031,7 +1139,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05023255813953489,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05023255813953489,
+        "num_windows": 25,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -1040,7 +1154,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1177,
       "status": "VALID",
-      "wall_time_s": 0.0021459999989019707,
+      "wall_time_s": 0.0023539999997410632,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -1056,7 +1170,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07069767441860465,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07069767441860465,
+        "num_windows": 34,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -1065,7 +1185,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 980,
       "status": "VALID",
-      "wall_time_s": 0.002403500009677373,
+      "wall_time_s": 0.0024026000000958447,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -1081,7 +1201,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07069767441860465,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07069767441860465,
+        "num_windows": 34,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la01",
@@ -1090,7 +1216,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 871,
       "status": "OPTIMAL",
-      "wall_time_s": 0.30178880000312347,
+      "wall_time_s": 0.3003249999997024,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0b63c326e8a1a17fbfee4868119882643b1667dae169b61a47abda4d32cfb90d",
@@ -1109,7 +1235,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07069767441860465,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07069767441860465,
+        "num_windows": 34,
+        "horizon_hint": 1075
+      }
     },
     {
       "base_instance": "la02",
@@ -1118,7 +1250,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1055,
       "status": "VALID",
-      "wall_time_s": 0.0016170000017154962,
+      "wall_time_s": 0.001431700000011915,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1134,7 +1266,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1143,7 +1276,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 860,
       "status": "VALID",
-      "wall_time_s": 0.0016528999985894188,
+      "wall_time_s": 0.001806899999792222,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1159,7 +1292,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1168,7 +1302,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 655,
       "status": "OPTIMAL",
-      "wall_time_s": 0.34832030000688974,
+      "wall_time_s": 0.31548620000012306,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1187,7 +1321,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1196,7 +1331,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1162,
       "status": "VALID",
-      "wall_time_s": 0.0016041000053519383,
+      "wall_time_s": 0.0014160000000629225,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "5f63af1459c7f9e80b0574a744d161f7dc65dce1a7921631013cdea42f7cf409",
@@ -1212,7 +1347,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1221,7 +1357,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 939,
       "status": "VALID",
-      "wall_time_s": 0.0023227999918162823,
+      "wall_time_s": 0.0017075999999178748,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "5f63af1459c7f9e80b0574a744d161f7dc65dce1a7921631013cdea42f7cf409",
@@ -1237,7 +1373,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1246,7 +1383,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 722,
       "status": "OPTIMAL",
-      "wall_time_s": 0.920927599989227,
+      "wall_time_s": 0.8127392000001237,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "5f63af1459c7f9e80b0574a744d161f7dc65dce1a7921631013cdea42f7cf409",
@@ -1265,7 +1402,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1274,7 +1412,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1067,
       "status": "VALID",
-      "wall_time_s": 0.001452099997550249,
+      "wall_time_s": 0.001373399999920366,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "46c18fbe636bc07da58e1df607bae130678c26d118981fc40de47598ca54d73c",
@@ -1290,7 +1428,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1299,7 +1438,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 880,
       "status": "VALID",
-      "wall_time_s": 0.0016844999918248504,
+      "wall_time_s": 0.001991399999951682,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "46c18fbe636bc07da58e1df607bae130678c26d118981fc40de47598ca54d73c",
@@ -1315,7 +1454,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1324,7 +1464,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 717,
       "status": "OPTIMAL",
-      "wall_time_s": 0.14057960000354797,
+      "wall_time_s": 0.13028589999976248,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "46c18fbe636bc07da58e1df607bae130678c26d118981fc40de47598ca54d73c",
@@ -1343,7 +1483,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1352,7 +1493,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 891,
       "status": "VALID",
-      "wall_time_s": 0.0015530999953625724,
+      "wall_time_s": 0.0014972000003581343,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "ce78bf509b1da1cb3773b49613c596db765c1b8851f6a23d5d6a33e234415759",
@@ -1368,7 +1509,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1377,7 +1519,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 806,
       "status": "VALID",
-      "wall_time_s": 0.0017261000029975548,
+      "wall_time_s": 0.0016324000002896355,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "ce78bf509b1da1cb3773b49613c596db765c1b8851f6a23d5d6a33e234415759",
@@ -1393,7 +1535,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1402,7 +1545,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 655,
       "status": "OPTIMAL",
-      "wall_time_s": 0.02323969999270048,
+      "wall_time_s": 0.022160900000017136,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "ce78bf509b1da1cb3773b49613c596db765c1b8851f6a23d5d6a33e234415759",
@@ -1421,7 +1564,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la02",
@@ -1430,7 +1574,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1276,
       "status": "VALID",
-      "wall_time_s": 0.002293099998496473,
+      "wall_time_s": 0.0016439000000900705,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1446,7 +1590,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.03033175355450237,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.03033175355450237,
+        "num_windows": 18,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1455,7 +1605,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 932,
       "status": "VALID",
-      "wall_time_s": 0.0025693000061437488,
+      "wall_time_s": 0.0020789000000149827,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1471,7 +1621,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.03033175355450237,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.03033175355450237,
+        "num_windows": 18,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1480,7 +1636,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 761,
       "status": "OPTIMAL",
-      "wall_time_s": 0.24022799999511335,
+      "wall_time_s": 0.23627299999998286,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1499,7 +1655,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.03033175355450237,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.03033175355450237,
+        "num_windows": 18,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1508,7 +1670,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1207,
       "status": "VALID",
-      "wall_time_s": 0.004384500003652647,
+      "wall_time_s": 0.0025786999999581894,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1524,7 +1686,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05023696682464455,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05023696682464455,
+        "num_windows": 25,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1533,7 +1701,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 1003,
       "status": "VALID",
-      "wall_time_s": 0.004745500002172776,
+      "wall_time_s": 0.0020623000000341563,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1549,7 +1717,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05023696682464455,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05023696682464455,
+        "num_windows": 25,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1558,7 +1732,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 811,
       "status": "OPTIMAL",
-      "wall_time_s": 0.15645080000103917,
+      "wall_time_s": 0.14796899999964808,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1577,7 +1751,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05023696682464455,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05023696682464455,
+        "num_windows": 25,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1586,7 +1766,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1212,
       "status": "VALID",
-      "wall_time_s": 0.0021176999871386215,
+      "wall_time_s": 0.0018929000002572138,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1602,7 +1782,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07014218009478673,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07014218009478673,
+        "num_windows": 32,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1611,7 +1797,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 987,
       "status": "VALID",
-      "wall_time_s": 0.0024532999959774315,
+      "wall_time_s": 0.002232399999684276,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1627,7 +1813,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07014218009478673,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07014218009478673,
+        "num_windows": 32,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la02",
@@ -1636,7 +1828,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 804,
       "status": "OPTIMAL",
-      "wall_time_s": 0.4142563000059454,
+      "wall_time_s": 0.38357429999996384,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0d8ca814fe5fd194eb1e831e76a6af356ae0b9fbee98a18a0a1ff913b4aba9e6",
@@ -1655,7 +1847,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07014218009478673,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07014218009478673,
+        "num_windows": 32,
+        "horizon_hint": 1055
+      }
     },
     {
       "base_instance": "la03",
@@ -1664,7 +1862,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 795,
       "status": "VALID",
-      "wall_time_s": 0.0015890999929979444,
+      "wall_time_s": 0.0015948000000207685,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -1680,7 +1878,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1689,7 +1888,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 713,
       "status": "VALID",
-      "wall_time_s": 0.0017917999939527363,
+      "wall_time_s": 0.001923600000282022,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -1705,7 +1904,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1714,7 +1914,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 597,
       "status": "OPTIMAL",
-      "wall_time_s": 1.0116121000028215,
+      "wall_time_s": 0.9494273000000248,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -1733,7 +1933,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1742,7 +1943,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 874,
       "status": "VALID",
-      "wall_time_s": 0.0014930000033928081,
+      "wall_time_s": 0.0015604000000166707,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0863b37e77549e5935fb45a67bccea4cf012e642a7fe168c33656f19ea6f1215",
@@ -1758,7 +1959,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1767,7 +1969,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 785,
       "status": "VALID",
-      "wall_time_s": 0.0016116000042529777,
+      "wall_time_s": 0.0017766999999366817,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0863b37e77549e5935fb45a67bccea4cf012e642a7fe168c33656f19ea6f1215",
@@ -1783,7 +1985,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1792,7 +1995,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 656,
       "status": "OPTIMAL",
-      "wall_time_s": 0.8966213999956381,
+      "wall_time_s": 0.8249256000003697,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "0863b37e77549e5935fb45a67bccea4cf012e642a7fe168c33656f19ea6f1215",
@@ -1811,7 +2014,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1820,7 +2024,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 899,
       "status": "VALID",
-      "wall_time_s": 0.001619400005438365,
+      "wall_time_s": 0.0014652999998361338,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "e69c9c918d00835be1b1c3137c06fdeb8c83ac0361da76eaedf7e9632264b5d1",
@@ -1836,7 +2040,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1845,7 +2050,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 781,
       "status": "VALID",
-      "wall_time_s": 0.00416179999592714,
+      "wall_time_s": 0.001917200000207231,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "e69c9c918d00835be1b1c3137c06fdeb8c83ac0361da76eaedf7e9632264b5d1",
@@ -1861,7 +2066,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1870,7 +2076,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 683,
       "status": "OPTIMAL",
-      "wall_time_s": 0.16338189999805763,
+      "wall_time_s": 0.12696740000001228,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "e69c9c918d00835be1b1c3137c06fdeb8c83ac0361da76eaedf7e9632264b5d1",
@@ -1889,7 +2095,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1898,7 +2105,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 819,
       "status": "VALID",
-      "wall_time_s": 0.0025991999864345416,
+      "wall_time_s": 0.0022367000001395354,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "c2dca07c98c02ecf1fa394b66e0bdfc40a95776fc729bbd7c3ccc37a2ddd1a99",
@@ -1914,7 +2121,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1923,7 +2131,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 702,
       "status": "VALID",
-      "wall_time_s": 0.002026799993473105,
+      "wall_time_s": 0.00216119999959119,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "c2dca07c98c02ecf1fa394b66e0bdfc40a95776fc729bbd7c3ccc37a2ddd1a99",
@@ -1939,7 +2147,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1948,7 +2157,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 525,
       "status": "OPTIMAL",
-      "wall_time_s": 0.4399667999969097,
+      "wall_time_s": 0.40032960000007733,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "c2dca07c98c02ecf1fa394b66e0bdfc40a95776fc729bbd7c3ccc37a2ddd1a99",
@@ -1967,7 +2176,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la03",
@@ -1976,7 +2186,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1003,
       "status": "VALID",
-      "wall_time_s": 0.0018278999923495576,
+      "wall_time_s": 0.001955400000042573,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -1992,7 +2202,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.03018867924528302,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.03018867924528302,
+        "num_windows": 16,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2001,7 +2217,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 855,
       "status": "VALID",
-      "wall_time_s": 0.002112200003466569,
+      "wall_time_s": 0.0021257000003060966,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2017,7 +2233,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.03018867924528302,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.03018867924528302,
+        "num_windows": 16,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2026,7 +2248,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 720,
       "status": "OPTIMAL",
-      "wall_time_s": 0.13847559998976067,
+      "wall_time_s": 0.12190300000020216,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2045,7 +2267,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.03018867924528302,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.03018867924528302,
+        "num_windows": 16,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2054,7 +2282,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 922,
       "status": "VALID",
-      "wall_time_s": 0.0025236000074073672,
+      "wall_time_s": 0.0021291999996719824,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2070,7 +2298,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.050314465408805034,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.050314465408805034,
+        "num_windows": 21,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2079,7 +2313,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 785,
       "status": "VALID",
-      "wall_time_s": 0.0021431000059237704,
+      "wall_time_s": 0.0022396000003936933,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2095,7 +2329,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.050314465408805034,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.050314465408805034,
+        "num_windows": 21,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2104,7 +2344,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 772,
       "status": "OPTIMAL",
-      "wall_time_s": 0.24341110000386834,
+      "wall_time_s": 0.21625410000024203,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2123,7 +2363,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.050314465408805034,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.050314465408805034,
+        "num_windows": 21,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2132,7 +2378,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1068,
       "status": "VALID",
-      "wall_time_s": 0.002047300004051067,
+      "wall_time_s": 0.001797900000383379,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2148,7 +2394,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07044025157232704,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07044025157232704,
+        "num_windows": 25,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2157,7 +2409,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 898,
       "status": "VALID",
-      "wall_time_s": 0.0022081000061007217,
+      "wall_time_s": 0.0024395000000367872,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2173,7 +2425,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07044025157232704,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07044025157232704,
+        "num_windows": 25,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la03",
@@ -2182,7 +2440,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 776,
       "status": "OPTIMAL",
-      "wall_time_s": 0.7583021000027657,
+      "wall_time_s": 0.9953332000000046,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "d3922715245048dc8156598cfcb59a8e4a9b2e8c2dea3a6c9a0b0648ea049a31",
@@ -2201,7 +2459,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07044025157232704,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07044025157232704,
+        "num_windows": 25,
+        "horizon_hint": 795
+      }
     },
     {
       "base_instance": "la04",
@@ -2210,7 +2474,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 842,
       "status": "VALID",
-      "wall_time_s": 0.0023689999943599105,
+      "wall_time_s": 0.00146199999971941,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2226,7 +2490,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2235,7 +2500,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 817,
       "status": "VALID",
-      "wall_time_s": 0.0019656999938888475,
+      "wall_time_s": 0.0016670999998495972,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2251,7 +2516,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2260,7 +2526,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 590,
       "status": "OPTIMAL",
-      "wall_time_s": 0.23673049999342766,
+      "wall_time_s": 0.2282822999995915,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2279,7 +2545,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2288,7 +2555,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 928,
       "status": "VALID",
-      "wall_time_s": 0.0015062999882502481,
+      "wall_time_s": 0.001477199999953882,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "5a63189938003ae865ed969df1513ea1bcb18c5dd1b0c9f11650866fa164c537",
@@ -2304,7 +2571,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2313,7 +2581,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 899,
       "status": "VALID",
-      "wall_time_s": 0.002135899994755164,
+      "wall_time_s": 0.0016071999998530373,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "5a63189938003ae865ed969df1513ea1bcb18c5dd1b0c9f11650866fa164c537",
@@ -2329,7 +2597,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2338,7 +2607,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 648,
       "status": "OPTIMAL",
-      "wall_time_s": 0.3253984000039054,
+      "wall_time_s": 0.30822459999990315,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "5a63189938003ae865ed969df1513ea1bcb18c5dd1b0c9f11650866fa164c537",
@@ -2357,7 +2626,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2366,7 +2636,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 960,
       "status": "VALID",
-      "wall_time_s": 0.0017893000040203333,
+      "wall_time_s": 0.0015026999999463442,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c9482d4b369a979e483dc2d87e2629d500bbd4d314e2043f04bb3ecc8ba8c6d6",
@@ -2382,7 +2652,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2391,7 +2662,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 806,
       "status": "VALID",
-      "wall_time_s": 0.002150100001017563,
+      "wall_time_s": 0.0017874999998639396,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c9482d4b369a979e483dc2d87e2629d500bbd4d314e2043f04bb3ecc8ba8c6d6",
@@ -2407,7 +2678,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2416,7 +2688,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 641,
       "status": "OPTIMAL",
-      "wall_time_s": 0.18489479999698233,
+      "wall_time_s": 0.13437860000021828,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c9482d4b369a979e483dc2d87e2629d500bbd4d314e2043f04bb3ecc8ba8c6d6",
@@ -2435,7 +2707,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2444,7 +2717,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 866,
       "status": "VALID",
-      "wall_time_s": 0.0018085000046994537,
+      "wall_time_s": 0.0013695000002371671,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "9ee98659f3a3967b964643aa6c0befc967dcb08bb7e5bfbb5e33525c09516a43",
@@ -2460,7 +2733,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2469,7 +2743,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 799,
       "status": "VALID",
-      "wall_time_s": 0.001765500011970289,
+      "wall_time_s": 0.0015604000000166707,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "9ee98659f3a3967b964643aa6c0befc967dcb08bb7e5bfbb5e33525c09516a43",
@@ -2485,7 +2759,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2494,7 +2769,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 574,
       "status": "OPTIMAL",
-      "wall_time_s": 0.10300699999788776,
+      "wall_time_s": 0.09309869999970033,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "9ee98659f3a3967b964643aa6c0befc967dcb08bb7e5bfbb5e33525c09516a43",
@@ -2513,7 +2788,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la04",
@@ -2522,7 +2798,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 862,
       "status": "VALID",
-      "wall_time_s": 0.0019964999955845997,
+      "wall_time_s": 0.0019593000001805194,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2538,7 +2814,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030878859857482184,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030878859857482184,
+        "num_windows": 16,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2547,7 +2829,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 915,
       "status": "VALID",
-      "wall_time_s": 0.0033631999976933002,
+      "wall_time_s": 0.002038500000253407,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2563,7 +2845,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030878859857482184,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030878859857482184,
+        "num_windows": 16,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2572,7 +2860,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 635,
       "status": "OPTIMAL",
-      "wall_time_s": 0.30284519999986514,
+      "wall_time_s": 0.24818950000008044,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2591,7 +2879,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030878859857482184,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030878859857482184,
+        "num_windows": 16,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2600,7 +2894,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1133,
       "status": "VALID",
-      "wall_time_s": 0.0017913000046974048,
+      "wall_time_s": 0.0023702999997112784,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2616,7 +2910,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.0510688836104513,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.0510688836104513,
+        "num_windows": 23,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2625,7 +2925,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 858,
       "status": "VALID",
-      "wall_time_s": 0.002186699988669716,
+      "wall_time_s": 0.0022831999999652908,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2641,7 +2941,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.0510688836104513,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.0510688836104513,
+        "num_windows": 23,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2650,7 +2956,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 738,
       "status": "OPTIMAL",
-      "wall_time_s": 0.5740684000047622,
+      "wall_time_s": 0.4825983999999153,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2669,7 +2975,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.0510688836104513,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.0510688836104513,
+        "num_windows": 23,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2678,7 +2990,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1101,
       "status": "VALID",
-      "wall_time_s": 0.0017977000097744167,
+      "wall_time_s": 0.005310600000029808,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2694,7 +3006,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07007125890736342,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07007125890736342,
+        "num_windows": 28,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2703,7 +3021,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 927,
       "status": "VALID",
-      "wall_time_s": 0.002093100003548898,
+      "wall_time_s": 0.0020549999999275315,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2719,7 +3037,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07007125890736342,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07007125890736342,
+        "num_windows": 28,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la04",
@@ -2728,7 +3052,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 789,
       "status": "OPTIMAL",
-      "wall_time_s": 0.7081010999972932,
+      "wall_time_s": 0.6013085999998111,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "4ad10f104cf8dd209137676f3b85f527a3b854d9ed9a3d31c713a1d09a7f2d7c",
@@ -2747,7 +3071,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07007125890736342,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07007125890736342,
+        "num_windows": 28,
+        "horizon_hint": 842
+      }
     },
     {
       "base_instance": "la05",
@@ -2756,7 +3086,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 977,
       "status": "VALID",
-      "wall_time_s": 0.0015124999918043613,
+      "wall_time_s": 0.0016159000001607637,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -2772,7 +3102,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2781,7 +3112,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 621,
       "status": "VALID",
-      "wall_time_s": 0.0017389999993611127,
+      "wall_time_s": 0.002327400000012858,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -2797,7 +3128,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2806,7 +3138,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 593,
       "status": "OPTIMAL",
-      "wall_time_s": 0.007811799994669855,
+      "wall_time_s": 0.008993599999939761,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -2825,7 +3157,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2834,7 +3167,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1078,
       "status": "VALID",
-      "wall_time_s": 0.0014497999945888296,
+      "wall_time_s": 0.0015389999998660642,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c7e5273ca269e4bf2b828ae2fdb78c8f361674384c5adc814bbd1ad691dcfcbb",
@@ -2850,7 +3183,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2859,7 +3193,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 685,
       "status": "VALID",
-      "wall_time_s": 0.0016834999987622723,
+      "wall_time_s": 0.0016416999997090898,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c7e5273ca269e4bf2b828ae2fdb78c8f361674384c5adc814bbd1ad691dcfcbb",
@@ -2875,7 +3209,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2884,7 +3219,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 654,
       "status": "OPTIMAL",
-      "wall_time_s": 0.0077852999966125935,
+      "wall_time_s": 0.008736100000078295,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "c7e5273ca269e4bf2b828ae2fdb78c8f361674384c5adc814bbd1ad691dcfcbb",
@@ -2903,7 +3238,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2912,7 +3248,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 977,
       "status": "VALID",
-      "wall_time_s": 0.0014510000037262216,
+      "wall_time_s": 0.0019016999999621476,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "6c5a76f2b4fcde52ff19e7217d7907b4a770c09abcc99dd6751eb0708498d006",
@@ -2928,7 +3264,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2937,7 +3274,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 741,
       "status": "VALID",
-      "wall_time_s": 0.0018305999983567744,
+      "wall_time_s": 0.0019216999999116524,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "6c5a76f2b4fcde52ff19e7217d7907b4a770c09abcc99dd6751eb0708498d006",
@@ -2953,7 +3290,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2962,7 +3300,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 713,
       "status": "OPTIMAL",
-      "wall_time_s": 0.009644000005209818,
+      "wall_time_s": 0.008511099999850558,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "6c5a76f2b4fcde52ff19e7217d7907b4a770c09abcc99dd6751eb0708498d006",
@@ -2981,7 +3319,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -2990,7 +3329,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 844,
       "status": "VALID",
-      "wall_time_s": 0.0018893999949796125,
+      "wall_time_s": 0.0016258000000561879,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "fd01017b62e7d494f47e82cb566f71c66ebf2f89596ac29a3d229f2fb2aa0c6e",
@@ -3006,7 +3345,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -3015,7 +3355,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 538,
       "status": "VALID",
-      "wall_time_s": 0.00222090000170283,
+      "wall_time_s": 0.0018852999996852304,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "fd01017b62e7d494f47e82cb566f71c66ebf2f89596ac29a3d229f2fb2aa0c6e",
@@ -3031,7 +3371,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -3040,7 +3381,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 532,
       "status": "OPTIMAL",
-      "wall_time_s": 0.009169099997961894,
+      "wall_time_s": 0.08946379999997589,
       "num_jobs": 10,
       "num_machines": 7,
       "matrix_hash": "fd01017b62e7d494f47e82cb566f71c66ebf2f89596ac29a3d229f2fb2aa0c6e",
@@ -3059,7 +3400,8 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": null,
+      "condition_meta": {}
     },
     {
       "base_instance": "la05",
@@ -3068,7 +3410,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 873,
       "status": "VALID",
-      "wall_time_s": 0.0038786000077379867,
+      "wall_time_s": 0.001784999999927095,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3084,7 +3426,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030706243602865915,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030706243602865915,
+        "num_windows": 18,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3093,7 +3441,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 686,
       "status": "VALID",
-      "wall_time_s": 0.0029691999952774495,
+      "wall_time_s": 0.0019468999998935033,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3109,7 +3457,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030706243602865915,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030706243602865915,
+        "num_windows": 18,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3118,7 +3472,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 644,
       "status": "OPTIMAL",
-      "wall_time_s": 0.022703199996612966,
+      "wall_time_s": 0.020346000000245112,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3137,7 +3491,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.030706243602865915,
+      "condition_meta": {
+        "target_unavailability": 0.03,
+        "achieved_unavailability": 0.030706243602865915,
+        "num_windows": 18,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3146,7 +3506,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1021,
       "status": "VALID",
-      "wall_time_s": 0.0020065999997314066,
+      "wall_time_s": 0.0021596000001409266,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3162,7 +3522,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05015353121801433,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05015353121801433,
+        "num_windows": 23,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3171,7 +3537,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 751,
       "status": "VALID",
-      "wall_time_s": 0.0023357000027317554,
+      "wall_time_s": 0.002076000000215572,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3187,7 +3553,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05015353121801433,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05015353121801433,
+        "num_windows": 23,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3196,7 +3568,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 675,
       "status": "OPTIMAL",
-      "wall_time_s": 0.6349875000014435,
+      "wall_time_s": 0.5966432999998688,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3215,7 +3587,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.05015353121801433,
+      "condition_meta": {
+        "target_unavailability": 0.05,
+        "achieved_unavailability": 0.05015353121801433,
+        "num_windows": 23,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3224,7 +3602,7 @@
       "solver": "spt@giffler-thompson",
       "makespan": 1048,
       "status": "VALID",
-      "wall_time_s": 0.004877700004726648,
+      "wall_time_s": 0.0019257000003563007,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3240,7 +3618,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07062436028659161,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07062436028659161,
+        "num_windows": 31,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3249,7 +3633,7 @@
       "solver": "mwkr@giffler-thompson",
       "makespan": 767,
       "status": "VALID",
-      "wall_time_s": 0.002998800002387725,
+      "wall_time_s": 0.002169100000173785,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3265,7 +3649,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07062436028659161,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07062436028659161,
+        "num_windows": 31,
+        "horizon_hint": 977
+      }
     },
     {
       "base_instance": "la05",
@@ -3274,7 +3664,7 @@
       "solver": "cp-sat(w=1,seed=1)",
       "makespan": 739,
       "status": "OPTIMAL",
-      "wall_time_s": 0.12760079999861773,
+      "wall_time_s": 0.12154539999983172,
       "num_jobs": 10,
       "num_machines": 5,
       "matrix_hash": "3fe86bc0db09f9f20b40993b238cc53b5d3b60df80458d494c65c1fa31f996f9",
@@ -3293,7 +3683,13 @@
         "job_shop_lib": "1.7.2",
         "ortools": "9.12.4544"
       },
-      "achieved_unavailability": null
+      "achieved_unavailability": 0.07062436028659161,
+      "condition_meta": {
+        "target_unavailability": 0.07,
+        "achieved_unavailability": 0.07062436028659161,
+        "num_windows": 31,
+        "horizon_hint": 977
+      }
     }
   ]
 }

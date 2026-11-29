@@ -100,7 +100,7 @@ def solve_with_policy(
         status="VALID",
         wall_time_s=wall,
         best_bound=None,
-        params={"policy": getattr(policy, "__name__", "anonymous"), "sgs": sgs, "seed": seed},
+        params={"policy": getattr(policy, "__name__", "anonymous"), "sgs": sgs},
         versions=record_versions(),
         schedule=ops,
     )
